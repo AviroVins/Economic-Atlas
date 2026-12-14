@@ -1,181 +1,811 @@
 city,unit_id,indicator_code,year,value,is_missing
+Białystok,062013761000,bezrobocie_rok,2011,12.316666666666668,False
+Białystok,062013761000,bezrobocie_rok,2012,12.875,False
+Białystok,062013761000,bezrobocie_rok,2013,13.941666666666668,False
+Białystok,062013761000,bezrobocie_rok,2014,12.916666666666666,False
+Białystok,062013761000,bezrobocie_rok,2015,11.375,False
+Białystok,062013761000,bezrobocie_rok,2016,9.950000000000001,False
+Białystok,062013761000,bezrobocie_rok,2017,8.075000000000001,False
+Białystok,062013761000,bezrobocie_rok,2018,6.641666666666667,False
 Białystok,062013761000,bezrobocie_rok,2019,5.808333333333334,False
 Białystok,062013761000,bezrobocie_rok,2020,6.308333333333334,False
 Białystok,062013761000,bezrobocie_rok,2021,6.883333333333333,False
 Białystok,062013761000,bezrobocie_rok,2022,5.741666666666667,False
 Białystok,062013761000,bezrobocie_rok,2023,5.208333333333333,False
+Białystok,062013761000,bezrobocie_rok,2024,5.1499999999999995,False
+Białystok,062013761000,bezrobocie_rok,2025,5.491666666666667,False
+Bydgoszcz,040410661000,bezrobocie_rok,2011,7.8999999999999995,False
+Bydgoszcz,040410661000,bezrobocie_rok,2012,8.4,False
+Bydgoszcz,040410661000,bezrobocie_rok,2013,9.083333333333334,False
+Bydgoszcz,040410661000,bezrobocie_rok,2014,8.266666666666667,False
+Bydgoszcz,040410661000,bezrobocie_rok,2015,6.308333333333334,False
+Bydgoszcz,040410661000,bezrobocie_rok,2016,5.183333333333334,False
+Bydgoszcz,040410661000,bezrobocie_rok,2017,4.3999999999999995,False
+Bydgoszcz,040410661000,bezrobocie_rok,2018,3.7583333333333333,False
 Bydgoszcz,040410661000,bezrobocie_rok,2019,3.3166666666666664,False
 Bydgoszcz,040410661000,bezrobocie_rok,2020,3.25,False
 Bydgoszcz,040410661000,bezrobocie_rok,2021,3.266666666666667,False
 Bydgoszcz,040410661000,bezrobocie_rok,2022,2.216666666666667,False
 Bydgoszcz,040410661000,bezrobocie_rok,2023,2.341666666666667,False
+Bydgoszcz,040410661000,bezrobocie_rok,2024,2.3166666666666664,False
+Bydgoszcz,040410661000,bezrobocie_rok,2025,2.65,False
+Gdańsk,042214361000,bezrobocie_rok,2011,5.416666666666667,False
+Gdańsk,042214361000,bezrobocie_rok,2012,6.016666666666667,False
+Gdańsk,042214361000,bezrobocie_rok,2013,6.941666666666666,False
+Gdańsk,042214361000,bezrobocie_rok,2014,6.175,False
+Gdańsk,042214361000,bezrobocie_rok,2015,4.983333333333333,False
+Gdańsk,042214361000,bezrobocie_rok,2016,3.841666666666667,False
+Gdańsk,042214361000,bezrobocie_rok,2017,3.2916666666666665,False
+Gdańsk,042214361000,bezrobocie_rok,2018,2.6666666666666665,False
 Gdańsk,042214361000,bezrobocie_rok,2019,2.533333333333333,False
 Gdańsk,042214361000,bezrobocie_rok,2020,3.0749999999999997,False
 Gdańsk,042214361000,bezrobocie_rok,2021,3.5583333333333336,False
 Gdańsk,042214361000,bezrobocie_rok,2022,2.525,False
 Gdańsk,042214361000,bezrobocie_rok,2023,2.5,False
+Gdańsk,042214361000,bezrobocie_rok,2024,2.558333333333333,False
+Gdańsk,042214361000,bezrobocie_rok,2025,2.783333333333333,False
+Gorzów Wielkopolski,020811361000,bezrobocie_rok,2011,8.708333333333334,False
+Gorzów Wielkopolski,020811361000,bezrobocie_rok,2012,9.533333333333333,False
+Gorzów Wielkopolski,020811361000,bezrobocie_rok,2013,9.233333333333333,False
+Gorzów Wielkopolski,020811361000,bezrobocie_rok,2014,7.183333333333334,False
+Gorzów Wielkopolski,020811361000,bezrobocie_rok,2015,5.491666666666667,False
+Gorzów Wielkopolski,020811361000,bezrobocie_rok,2016,4.625,False
+Gorzów Wielkopolski,020811361000,bezrobocie_rok,2017,3.5083333333333333,False
+Gorzów Wielkopolski,020811361000,bezrobocie_rok,2018,2.625,False
 Gorzów Wielkopolski,020811361000,bezrobocie_rok,2019,2.3666666666666667,False
 Gorzów Wielkopolski,020811361000,bezrobocie_rok,2020,3.475,False
 Gorzów Wielkopolski,020811361000,bezrobocie_rok,2021,3.283333333333333,False
 Gorzów Wielkopolski,020811361000,bezrobocie_rok,2022,2.3666666666666667,False
 Gorzów Wielkopolski,020811361000,bezrobocie_rok,2023,2.4499999999999997,False
+Gorzów Wielkopolski,020811361000,bezrobocie_rok,2024,2.408333333333333,False
+Gorzów Wielkopolski,020811361000,bezrobocie_rok,2025,3.3083333333333336,False
+Katowice,012414869000,bezrobocie_rok,2011,4.191666666666666,False
+Katowice,012414869000,bezrobocie_rok,2012,4.8500000000000005,False
+Katowice,012414869000,bezrobocie_rok,2013,5.516666666666667,False
+Katowice,012414869000,bezrobocie_rok,2014,5.208333333333333,False
+Katowice,012414869000,bezrobocie_rok,2015,4.258333333333334,False
+Katowice,012414869000,bezrobocie_rok,2016,3.3083333333333336,False
+Katowice,012414869000,bezrobocie_rok,2017,2.5,False
+Katowice,012414869000,bezrobocie_rok,2018,1.9000000000000001,False
 Katowice,012414869000,bezrobocie_rok,2019,1.3583333333333334,False
 Katowice,012414869000,bezrobocie_rok,2020,1.4416666666666667,False
 Katowice,012414869000,bezrobocie_rok,2021,1.8333333333333333,False
 Katowice,012414869000,bezrobocie_rok,2022,1.7083333333333333,False
 Katowice,012414869000,bezrobocie_rok,2023,1.2083333333333333,False
+Katowice,012414869000,bezrobocie_rok,2024,1.0416666666666667,False
+Katowice,012414869000,bezrobocie_rok,2025,1.3166666666666667,False
+Kielce,052615261000,bezrobocie_rok,2011,10.291666666666666,False
+Kielce,052615261000,bezrobocie_rok,2012,10.366666666666665,False
+Kielce,052615261000,bezrobocie_rok,2013,11.049999999999999,False
+Kielce,052615261000,bezrobocie_rok,2014,10.616666666666667,False
+Kielce,052615261000,bezrobocie_rok,2015,9.108333333333333,False
+Kielce,052615261000,bezrobocie_rok,2016,8.141666666666667,False
+Kielce,052615261000,bezrobocie_rok,2017,6.591666666666666,False
+Kielce,052615261000,bezrobocie_rok,2018,5.641666666666667,False
 Kielce,052615261000,bezrobocie_rok,2019,5.133333333333334,False
 Kielce,052615261000,bezrobocie_rok,2020,5.616666666666667,False
 Kielce,052615261000,bezrobocie_rok,2021,5.658333333333334,False
 Kielce,052615261000,bezrobocie_rok,2022,4.8,False
 Kielce,052615261000,bezrobocie_rok,2023,4.741666666666666,False
+Kielce,052615261000,bezrobocie_rok,2024,4.6000000000000005,False
+Kielce,052615261000,bezrobocie_rok,2025,5.008333333333334,False
+Kraków,011212161000,bezrobocie_rok,2011,4.808333333333333,False
+Kraków,011212161000,bezrobocie_rok,2012,5.45,False
+Kraków,011212161000,bezrobocie_rok,2013,6.1499999999999995,False
+Kraków,011212161000,bezrobocie_rok,2014,5.583333333333333,False
+Kraków,011212161000,bezrobocie_rok,2015,4.8,False
+Kraków,011212161000,bezrobocie_rok,2016,4.05,False
+Kraków,011212161000,bezrobocie_rok,2017,3.108333333333333,False
+Kraków,011212161000,bezrobocie_rok,2018,2.525,False
 Kraków,011212161000,bezrobocie_rok,2019,2.1999999999999997,False
 Kraków,011212161000,bezrobocie_rok,2020,2.5500000000000003,False
 Kraków,011212161000,bezrobocie_rok,2021,3.158333333333333,False
 Kraków,011212161000,bezrobocie_rok,2022,2.525,False
 Kraków,011212161000,bezrobocie_rok,2023,2.091666666666667,False
+Kraków,011212161000,bezrobocie_rok,2024,2.0500000000000003,False
+Kraków,011212161000,bezrobocie_rok,2025,2.3000000000000003,False
+Lublin,060611163000,bezrobocie_rok,2011,9.6,False
+Lublin,060611163000,bezrobocie_rok,2012,9.658333333333333,False
+Lublin,060611163000,bezrobocie_rok,2013,10.200000000000001,False
+Lublin,060611163000,bezrobocie_rok,2014,9.4,False
+Lublin,060611163000,bezrobocie_rok,2015,8.283333333333333,False
+Lublin,060611163000,bezrobocie_rok,2016,7.608333333333333,False
+Lublin,060611163000,bezrobocie_rok,2017,6.741666666666667,False
+Lublin,060611163000,bezrobocie_rok,2018,5.791666666666667,False
 Lublin,060611163000,bezrobocie_rok,2019,5.208333333333333,False
 Lublin,060611163000,bezrobocie_rok,2020,5.516666666666667,False
 Lublin,060611163000,bezrobocie_rok,2021,5.566666666666666,False
 Lublin,060611163000,bezrobocie_rok,2022,5.2,False
 Lublin,060611163000,bezrobocie_rok,2023,4.683333333333334,False
+Lublin,060611163000,bezrobocie_rok,2024,4.216666666666667,False
+Lublin,060611163000,bezrobocie_rok,2025,4.333333333333333,False
+Olsztyn,042815662000,bezrobocie_rok,2011,7.0,False
+Olsztyn,042815662000,bezrobocie_rok,2012,7.766666666666667,False
+Olsztyn,042815662000,bezrobocie_rok,2013,8.466666666666667,False
+Olsztyn,042815662000,bezrobocie_rok,2014,7.5249999999999995,False
+Olsztyn,042815662000,bezrobocie_rok,2015,6.316666666666666,False
+Olsztyn,042815662000,bezrobocie_rok,2016,5.416666666666667,False
+Olsztyn,042815662000,bezrobocie_rok,2017,4.766666666666667,False
+Olsztyn,042815662000,bezrobocie_rok,2018,3.841666666666667,False
 Olsztyn,042815662000,bezrobocie_rok,2019,2.975,False
 Olsztyn,042815662000,bezrobocie_rok,2020,3.4,False
 Olsztyn,042815662000,bezrobocie_rok,2021,3.1333333333333333,False
 Olsztyn,042815662000,bezrobocie_rok,2022,2.0749999999999997,False
 Olsztyn,042815662000,bezrobocie_rok,2023,2.0833333333333335,False
+Olsztyn,042815662000,bezrobocie_rok,2024,2.0833333333333335,False
+Olsztyn,042815662000,bezrobocie_rok,2025,2.35,False
+Opole,031613261000,bezrobocie_rok,2011,6.291666666666667,False
+Opole,031613261000,bezrobocie_rok,2012,6.8,False
+Opole,031613261000,bezrobocie_rok,2013,7.341666666666666,False
+Opole,031613261000,bezrobocie_rok,2014,6.558333333333334,False
+Opole,031613261000,bezrobocie_rok,2015,5.633333333333333,False
+Opole,031613261000,bezrobocie_rok,2016,5.116666666666666,False
+Opole,031613261000,bezrobocie_rok,2017,4.625,False
+Opole,031613261000,bezrobocie_rok,2018,3.591666666666667,False
 Opole,031613261000,bezrobocie_rok,2019,2.8166666666666664,False
 Opole,031613261000,bezrobocie_rok,2020,3.4499999999999997,False
 Opole,031613261000,bezrobocie_rok,2021,3.625,False
 Opole,031613261000,bezrobocie_rok,2022,3.1166666666666667,False
 Opole,031613261000,bezrobocie_rok,2023,3.0500000000000003,False
+Opole,031613261000,bezrobocie_rok,2024,2.9250000000000003,False
+Opole,031613261000,bezrobocie_rok,2025,3.0833333333333335,False
+Poznań,023016264000,bezrobocie_rok,2011,3.658333333333333,False
+Poznań,023016264000,bezrobocie_rok,2012,3.891666666666667,False
+Poznań,023016264000,bezrobocie_rok,2013,4.383333333333334,False
+Poznań,023016264000,bezrobocie_rok,2014,3.716666666666667,False
+Poznań,023016264000,bezrobocie_rok,2015,2.8000000000000003,False
+Poznań,023016264000,bezrobocie_rok,2016,2.216666666666667,False
+Poznań,023016264000,bezrobocie_rok,2017,1.7,False
+Poznań,023016264000,bezrobocie_rok,2018,1.3333333333333333,False
 Poznań,023016264000,bezrobocie_rok,2019,1.2083333333333333,False
 Poznań,023016264000,bezrobocie_rok,2020,1.6083333333333334,False
 Poznań,023016264000,bezrobocie_rok,2021,2.0,False
 Poznań,023016264000,bezrobocie_rok,2022,1.1833333333333333,False
 Poznań,023016264000,bezrobocie_rok,2023,1.1166666666666667,False
+Poznań,023016264000,bezrobocie_rok,2024,1.0833333333333333,False
+Poznań,023016264000,bezrobocie_rok,2025,1.275,False
+Rzeszów,061813563000,bezrobocie_rok,2011,7.558333333333334,False
+Rzeszów,061813563000,bezrobocie_rok,2012,7.8999999999999995,False
+Rzeszów,061813563000,bezrobocie_rok,2013,8.391666666666666,False
+Rzeszów,061813563000,bezrobocie_rok,2014,8.033333333333333,False
+Rzeszów,061813563000,bezrobocie_rok,2015,7.458333333333333,False
+Rzeszów,061813563000,bezrobocie_rok,2016,6.983333333333333,False
+Rzeszów,061813563000,bezrobocie_rok,2017,6.108333333333333,False
+Rzeszów,061813563000,bezrobocie_rok,2018,5.316666666666666,False
 Rzeszów,061813563000,bezrobocie_rok,2019,4.958333333333333,False
 Rzeszów,061813563000,bezrobocie_rok,2020,5.3999999999999995,False
 Rzeszów,061813563000,bezrobocie_rok,2021,5.533333333333334,False
 Rzeszów,061813563000,bezrobocie_rok,2022,4.566666666666666,False
 Rzeszów,061813563000,bezrobocie_rok,2023,4.3,False
+Rzeszów,061813563000,bezrobocie_rok,2024,4.058333333333333,False
+Rzeszów,061813563000,bezrobocie_rok,2025,4.183333333333333,False
+Szczecin,023216562000,bezrobocie_rok,2011,10.0,False
+Szczecin,023216562000,bezrobocie_rok,2012,10.65,False
+Szczecin,023216562000,bezrobocie_rok,2013,11.016666666666666,False
+Szczecin,023216562000,bezrobocie_rok,2014,10.191666666666666,False
+Szczecin,023216562000,bezrobocie_rok,2015,8.041666666666666,False
+Szczecin,023216562000,bezrobocie_rok,2016,5.7,False
+Szczecin,023216562000,bezrobocie_rok,2017,4.008333333333333,False
+Szczecin,023216562000,bezrobocie_rok,2018,2.7916666666666665,False
 Szczecin,023216562000,bezrobocie_rok,2019,2.5083333333333333,False
 Szczecin,023216562000,bezrobocie_rok,2020,3.35,False
 Szczecin,023216562000,bezrobocie_rok,2021,3.8000000000000003,False
 Szczecin,023216562000,bezrobocie_rok,2022,3.1,False
 Szczecin,023216562000,bezrobocie_rok,2023,3.516666666666667,False
+Szczecin,023216562000,bezrobocie_rok,2024,3.558333333333333,False
+Szczecin,023216562000,bezrobocie_rok,2025,3.858333333333333,False
+Toruń,040410663000,bezrobocie_rok,2011,8.091666666666667,False
+Toruń,040410663000,bezrobocie_rok,2012,9.174999999999999,False
+Toruń,040410663000,bezrobocie_rok,2013,10.366666666666667,False
+Toruń,040410663000,bezrobocie_rok,2014,9.541666666666666,False
+Toruń,040410663000,bezrobocie_rok,2015,7.508333333333333,False
+Toruń,040410663000,bezrobocie_rok,2016,6.366666666666667,False
+Toruń,040410663000,bezrobocie_rok,2017,5.583333333333333,False
+Toruń,040410663000,bezrobocie_rok,2018,4.866666666666666,False
 Toruń,040410663000,bezrobocie_rok,2019,4.2749999999999995,False
 Toruń,040410663000,bezrobocie_rok,2020,4.391666666666667,False
 Toruń,040410663000,bezrobocie_rok,2021,4.358333333333333,False
 Toruń,040410663000,bezrobocie_rok,2022,3.591666666666667,False
 Toruń,040410663000,bezrobocie_rok,2023,3.2583333333333333,False
+Toruń,040410663000,bezrobocie_rok,2024,3.141666666666667,False
+Toruń,040410663000,bezrobocie_rok,2025,3.5500000000000003,False
+Warszawa,071412865000,bezrobocie_rok,2011,3.691666666666667,False
+Warszawa,071412865000,bezrobocie_rok,2012,4.066666666666666,False
+Warszawa,071412865000,bezrobocie_rok,2013,4.8,False
+Warszawa,071412865000,bezrobocie_rok,2014,4.616666666666666,False
+Warszawa,071412865000,bezrobocie_rok,2015,3.858333333333333,False
+Warszawa,071412865000,bezrobocie_rok,2016,3.091666666666667,False
+Warszawa,071412865000,bezrobocie_rok,2017,2.3583333333333334,False
+Warszawa,071412865000,bezrobocie_rok,2018,1.7249999999999999,False
 Warszawa,071412865000,bezrobocie_rok,2019,1.4000000000000001,False
 Warszawa,071412865000,bezrobocie_rok,2020,1.6083333333333334,False
 Warszawa,071412865000,bezrobocie_rok,2021,1.9083333333333332,False
 Warszawa,071412865000,bezrobocie_rok,2022,1.6166666666666665,False
 Warszawa,071412865000,bezrobocie_rok,2023,1.4583333333333333,False
+Warszawa,071412865000,bezrobocie_rok,2024,1.3999999999999997,False
+Warszawa,071412865000,bezrobocie_rok,2025,1.4916666666666665,False
+Wrocław,030210564000,bezrobocie_rok,2011,5.291666666666667,False
+Wrocław,030210564000,bezrobocie_rok,2012,5.333333333333333,False
+Wrocław,030210564000,bezrobocie_rok,2013,5.8,False
+Wrocław,030210564000,bezrobocie_rok,2014,5.008333333333334,False
+Wrocław,030210564000,bezrobocie_rok,2015,3.766666666666667,False
+Wrocław,030210564000,bezrobocie_rok,2016,3.125,False
+Wrocław,030210564000,bezrobocie_rok,2017,2.475,False
+Wrocław,030210564000,bezrobocie_rok,2018,2.0083333333333333,False
 Wrocław,030210564000,bezrobocie_rok,2019,1.7416666666666665,False
 Wrocław,030210564000,bezrobocie_rok,2020,2.1166666666666667,False
 Wrocław,030210564000,bezrobocie_rok,2021,2.4,False
 Wrocław,030210564000,bezrobocie_rok,2022,1.6833333333333333,False
 Wrocław,030210564000,bezrobocie_rok,2023,1.625,False
+Wrocław,030210564000,bezrobocie_rok,2024,1.675,False
+Wrocław,030210564000,bezrobocie_rok,2025,1.9916666666666665,False
+Zielona Góra,020811462000,bezrobocie_rok,2011,8.174999999999999,False
+Zielona Góra,020811462000,bezrobocie_rok,2012,8.558333333333334,False
+Zielona Góra,020811462000,bezrobocie_rok,2013,8.041666666666666,False
+Zielona Góra,020811462000,bezrobocie_rok,2014,7.616666666666667,False
+Zielona Góra,020811462000,bezrobocie_rok,2015,7.575,False
+Zielona Góra,020811462000,bezrobocie_rok,2016,5.383333333333333,False
+Zielona Góra,020811462000,bezrobocie_rok,2017,3.783333333333333,False
+Zielona Góra,020811462000,bezrobocie_rok,2018,3.391666666666667,False
 Zielona Góra,020811462000,bezrobocie_rok,2019,2.908333333333333,False
 Zielona Góra,020811462000,bezrobocie_rok,2020,3.4333333333333336,False
 Zielona Góra,020811462000,bezrobocie_rok,2021,3.9916666666666667,False
 Zielona Góra,020811462000,bezrobocie_rok,2022,3.0583333333333336,False
 Zielona Góra,020811462000,bezrobocie_rok,2023,2.8666666666666667,False
+Zielona Góra,020811462000,bezrobocie_rok,2024,2.983333333333333,False
+Zielona Góra,020811462000,bezrobocie_rok,2025,3.475,False
+Łódź,051011661000,bezrobocie_rok,2011,10.541666666666666,False
+Łódź,051011661000,bezrobocie_rok,2012,11.725,False
+Łódź,051011661000,bezrobocie_rok,2013,12.450000000000001,False
+Łódź,051011661000,bezrobocie_rok,2014,11.775,False
+Łódź,051011661000,bezrobocie_rok,2015,10.391666666666667,False
+Łódź,051011661000,bezrobocie_rok,2016,8.916666666666666,False
+Łódź,051011661000,bezrobocie_rok,2017,7.2,False
+Łódź,051011661000,bezrobocie_rok,2018,5.883333333333333,False
 Łódź,051011661000,bezrobocie_rok,2019,5.133333333333334,False
 Łódź,051011661000,bezrobocie_rok,2020,5.491666666666667,False
 Łódź,051011661000,bezrobocie_rok,2021,6.1499999999999995,False
 Łódź,051011661000,bezrobocie_rok,2022,5.333333333333333,False
 Łódź,051011661000,bezrobocie_rok,2023,4.608333333333333,False
+Łódź,051011661000,bezrobocie_rok,2024,4.541666666666667,False
+Łódź,051011661000,bezrobocie_rok,2025,5.133333333333334,False
+Białystok,062013761000,podmioty_regon,2011,1065.0,False
+Białystok,062013761000,podmioty_regon,2012,1099.0,False
+Białystok,062013761000,podmioty_regon,2013,1120.0,False
+Białystok,062013761000,podmioty_regon,2014,1142.0,False
+Białystok,062013761000,podmioty_regon,2015,1162.0,False
+Białystok,062013761000,podmioty_regon,2016,1175.0,False
+Białystok,062013761000,podmioty_regon,2017,1191.0,False
+Białystok,062013761000,podmioty_regon,2018,1208.0,False
+Białystok,062013761000,podmioty_regon,2019,1212.0,False
+Białystok,062013761000,podmioty_regon,2020,1271.0,False
+Białystok,062013761000,podmioty_regon,2021,1323.0,False
+Białystok,062013761000,podmioty_regon,2022,1381.0,False
+Białystok,062013761000,podmioty_regon,2023,1439.0,False
+Białystok,062013761000,podmioty_regon,2024,1485.0,False
+Białystok,062013761000,podmioty_regon,2025,1536.0,False
+Bydgoszcz,040410661000,podmioty_regon,2011,1182.0,False
+Bydgoszcz,040410661000,podmioty_regon,2012,1201.0,False
+Bydgoszcz,040410661000,podmioty_regon,2013,1208.0,False
+Bydgoszcz,040410661000,podmioty_regon,2014,1195.0,False
+Bydgoszcz,040410661000,podmioty_regon,2015,1205.0,False
+Bydgoszcz,040410661000,podmioty_regon,2016,1213.0,False
+Bydgoszcz,040410661000,podmioty_regon,2017,1220.0,False
+Bydgoszcz,040410661000,podmioty_regon,2018,1208.0,False
+Bydgoszcz,040410661000,podmioty_regon,2019,1245.0,False
+Bydgoszcz,040410661000,podmioty_regon,2020,1315.0,False
+Bydgoszcz,040410661000,podmioty_regon,2021,1359.0,False
+Bydgoszcz,040410661000,podmioty_regon,2022,1379.0,False
+Bydgoszcz,040410661000,podmioty_regon,2023,1414.0,False
+Bydgoszcz,040410661000,podmioty_regon,2024,1449.0,False
+Bydgoszcz,040410661000,podmioty_regon,2025,1487.0,False
+Gdańsk,042214361000,podmioty_regon,2011,1419.0,False
+Gdańsk,042214361000,podmioty_regon,2012,1470.0,False
+Gdańsk,042214361000,podmioty_regon,2013,1513.0,False
+Gdańsk,042214361000,podmioty_regon,2014,1541.0,False
+Gdańsk,042214361000,podmioty_regon,2015,1586.0,False
+Gdańsk,042214361000,podmioty_regon,2016,1626.0,False
+Gdańsk,042214361000,podmioty_regon,2017,1671.0,False
+Gdańsk,042214361000,podmioty_regon,2018,1651.0,False
+Gdańsk,042214361000,podmioty_regon,2019,1696.0,False
+Gdańsk,042214361000,podmioty_regon,2020,1707.0,False
+Gdańsk,042214361000,podmioty_regon,2021,1787.0,False
+Gdańsk,042214361000,podmioty_regon,2022,1880.0,False
+Gdańsk,042214361000,podmioty_regon,2023,1970.0,False
+Gdańsk,042214361000,podmioty_regon,2024,2053.0,False
+Gdańsk,042214361000,podmioty_regon,2025,2127.0,False
+Gorzów Wielkopolski,020811361000,podmioty_regon,2011,1425.0,False
+Gorzów Wielkopolski,020811361000,podmioty_regon,2012,1441.0,False
+Gorzów Wielkopolski,020811361000,podmioty_regon,2013,1449.0,False
+Gorzów Wielkopolski,020811361000,podmioty_regon,2014,1436.0,False
+Gorzów Wielkopolski,020811361000,podmioty_regon,2015,1441.0,False
+Gorzów Wielkopolski,020811361000,podmioty_regon,2016,1436.0,False
+Gorzów Wielkopolski,020811361000,podmioty_regon,2017,1444.0,False
+Gorzów Wielkopolski,020811361000,podmioty_regon,2018,1416.0,False
+Gorzów Wielkopolski,020811361000,podmioty_regon,2019,1437.0,False
+Gorzów Wielkopolski,020811361000,podmioty_regon,2020,1503.0,False
+Gorzów Wielkopolski,020811361000,podmioty_regon,2021,1562.0,False
+Gorzów Wielkopolski,020811361000,podmioty_regon,2022,1589.0,False
+Gorzów Wielkopolski,020811361000,podmioty_regon,2023,1629.0,False
+Gorzów Wielkopolski,020811361000,podmioty_regon,2024,1676.0,False
+Gorzów Wielkopolski,020811361000,podmioty_regon,2025,1716.0,False
+Katowice,012414869000,podmioty_regon,2011,1376.0,False
+Katowice,012414869000,podmioty_regon,2012,1434.0,False
+Katowice,012414869000,podmioty_regon,2013,1481.0,False
+Katowice,012414869000,podmioty_regon,2014,1509.0,False
+Katowice,012414869000,podmioty_regon,2015,1552.0,False
+Katowice,012414869000,podmioty_regon,2016,1588.0,False
+Katowice,012414869000,podmioty_regon,2017,1625.0,False
+Katowice,012414869000,podmioty_regon,2018,1610.0,False
+Katowice,012414869000,podmioty_regon,2019,1655.0,False
+Katowice,012414869000,podmioty_regon,2020,1737.0,False
+Katowice,012414869000,podmioty_regon,2021,1825.0,False
+Katowice,012414869000,podmioty_regon,2022,1907.0,False
+Katowice,012414869000,podmioty_regon,2023,1975.0,False
+Katowice,012414869000,podmioty_regon,2024,2035.0,False
+Katowice,012414869000,podmioty_regon,2025,2096.0,False
+Kielce,052615261000,podmioty_regon,2011,1390.0,False
+Kielce,052615261000,podmioty_regon,2012,1420.0,False
+Kielce,052615261000,podmioty_regon,2013,1443.0,False
+Kielce,052615261000,podmioty_regon,2014,1443.0,False
+Kielce,052615261000,podmioty_regon,2015,1457.0,False
+Kielce,052615261000,podmioty_regon,2016,1462.0,False
+Kielce,052615261000,podmioty_regon,2017,1466.0,False
+Kielce,052615261000,podmioty_regon,2018,1447.0,False
+Kielce,052615261000,podmioty_regon,2019,1479.0,False
+Kielce,052615261000,podmioty_regon,2020,1573.0,False
+Kielce,052615261000,podmioty_regon,2021,1633.0,False
+Kielce,052615261000,podmioty_regon,2022,1673.0,False
+Kielce,052615261000,podmioty_regon,2023,1715.0,False
+Kielce,052615261000,podmioty_regon,2024,1759.0,False
+Kielce,052615261000,podmioty_regon,2025,1800.0,False
+Kraków,011212161000,podmioty_regon,2011,1530.0,False
+Kraków,011212161000,podmioty_regon,2012,1598.0,False
+Kraków,011212161000,podmioty_regon,2013,1640.0,False
+Kraków,011212161000,podmioty_regon,2014,1661.0,False
+Kraków,011212161000,podmioty_regon,2015,1711.0,False
+Kraków,011212161000,podmioty_regon,2016,1758.0,False
+Kraków,011212161000,podmioty_regon,2017,1805.0,False
+Kraków,011212161000,podmioty_regon,2018,1822.0,False
+Kraków,011212161000,podmioty_regon,2019,1886.0,False
+Kraków,011212161000,podmioty_regon,2020,1909.0,False
+Kraków,011212161000,podmioty_regon,2021,1994.0,False
+Kraków,011212161000,podmioty_regon,2022,2094.0,False
+Kraków,011212161000,podmioty_regon,2023,2195.0,False
+Kraków,011212161000,podmioty_regon,2024,2293.0,False
+Kraków,011212161000,podmioty_regon,2025,2374.0,False
+Lublin,060611163000,podmioty_regon,2011,1182.0,False
+Lublin,060611163000,podmioty_regon,2012,1217.0,False
+Lublin,060611163000,podmioty_regon,2013,1261.0,False
+Lublin,060611163000,podmioty_regon,2014,1272.0,False
+Lublin,060611163000,podmioty_regon,2015,1289.0,False
+Lublin,060611163000,podmioty_regon,2016,1306.0,False
+Lublin,060611163000,podmioty_regon,2017,1335.0,False
+Lublin,060611163000,podmioty_regon,2018,1335.0,False
+Lublin,060611163000,podmioty_regon,2019,1359.0,False
+Lublin,060611163000,podmioty_regon,2020,1435.0,False
+Lublin,060611163000,podmioty_regon,2021,1500.0,False
+Lublin,060611163000,podmioty_regon,2022,1569.0,False
+Lublin,060611163000,podmioty_regon,2023,1626.0,False
+Lublin,060611163000,podmioty_regon,2024,1681.0,False
+Lublin,060611163000,podmioty_regon,2025,1742.0,False
+Olsztyn,042815662000,podmioty_regon,2011,1238.0,False
+Olsztyn,042815662000,podmioty_regon,2012,1272.0,False
+Olsztyn,042815662000,podmioty_regon,2013,1300.0,False
+Olsztyn,042815662000,podmioty_regon,2014,1312.0,False
+Olsztyn,042815662000,podmioty_regon,2015,1332.0,False
+Olsztyn,042815662000,podmioty_regon,2016,1340.0,False
+Olsztyn,042815662000,podmioty_regon,2017,1346.0,False
+Olsztyn,042815662000,podmioty_regon,2018,1337.0,False
+Olsztyn,042815662000,podmioty_regon,2019,1375.0,False
+Olsztyn,042815662000,podmioty_regon,2020,1421.0,False
+Olsztyn,042815662000,podmioty_regon,2021,1469.0,False
+Olsztyn,042815662000,podmioty_regon,2022,1503.0,False
+Olsztyn,042815662000,podmioty_regon,2023,1535.0,False
+Olsztyn,042815662000,podmioty_regon,2024,1563.0,False
+Olsztyn,042815662000,podmioty_regon,2025,1594.0,False
+Opole,031613261000,podmioty_regon,2011,1635.0,False
+Opole,031613261000,podmioty_regon,2012,1659.0,False
+Opole,031613261000,podmioty_regon,2013,1700.0,False
+Opole,031613261000,podmioty_regon,2014,1716.0,False
+Opole,031613261000,podmioty_regon,2015,1739.0,False
+Opole,031613261000,podmioty_regon,2016,1747.0,False
+Opole,031613261000,podmioty_regon,2017,1714.0,False
+Opole,031613261000,podmioty_regon,2018,1680.0,False
+Opole,031613261000,podmioty_regon,2019,1697.0,False
+Opole,031613261000,podmioty_regon,2020,1737.0,False
+Opole,031613261000,podmioty_regon,2021,1795.0,False
+Opole,031613261000,podmioty_regon,2022,1849.0,False
+Opole,031613261000,podmioty_regon,2023,1884.0,False
+Opole,031613261000,podmioty_regon,2024,1928.0,False
+Opole,031613261000,podmioty_regon,2025,1984.0,False
+Poznań,023016264000,podmioty_regon,2011,1796.0,False
+Poznań,023016264000,podmioty_regon,2012,1861.0,False
+Poznań,023016264000,podmioty_regon,2013,1917.0,False
+Poznań,023016264000,podmioty_regon,2014,1963.0,False
+Poznań,023016264000,podmioty_regon,2015,2006.0,False
+Poznań,023016264000,podmioty_regon,2016,2045.0,False
+Poznań,023016264000,podmioty_regon,2017,2090.0,False
+Poznań,023016264000,podmioty_regon,2018,2082.0,False
+Poznań,023016264000,podmioty_regon,2019,2158.0,False
+Poznań,023016264000,podmioty_regon,2020,2168.0,False
+Poznań,023016264000,podmioty_regon,2021,2257.0,False
+Poznań,023016264000,podmioty_regon,2022,2346.0,False
+Poznań,023016264000,podmioty_regon,2023,2426.0,False
+Poznań,023016264000,podmioty_regon,2024,2506.0,False
+Poznań,023016264000,podmioty_regon,2025,2576.0,False
+Rzeszów,061813563000,podmioty_regon,2011,1197.0,False
+Rzeszów,061813563000,podmioty_regon,2012,1231.0,False
+Rzeszów,061813563000,podmioty_regon,2013,1294.0,False
+Rzeszów,061813563000,podmioty_regon,2014,1341.0,False
+Rzeszów,061813563000,podmioty_regon,2015,1380.0,False
+Rzeszów,061813563000,podmioty_regon,2016,1413.0,False
+Rzeszów,061813563000,podmioty_regon,2017,1455.0,False
+Rzeszów,061813563000,podmioty_regon,2018,1463.0,False
+Rzeszów,061813563000,podmioty_regon,2019,1496.0,False
+Rzeszów,061813563000,podmioty_regon,2020,1584.0,False
+Rzeszów,061813563000,podmioty_regon,2021,1654.0,False
+Rzeszów,061813563000,podmioty_regon,2022,1730.0,False
+Rzeszów,061813563000,podmioty_regon,2023,1804.0,False
+Rzeszów,061813563000,podmioty_regon,2024,1844.0,False
+Rzeszów,061813563000,podmioty_regon,2025,1901.0,False
+Szczecin,023216562000,podmioty_regon,2011,1590.0,False
+Szczecin,023216562000,podmioty_regon,2012,1617.0,False
+Szczecin,023216562000,podmioty_regon,2013,1649.0,False
+Szczecin,023216562000,podmioty_regon,2014,1653.0,False
+Szczecin,023216562000,podmioty_regon,2015,1676.0,False
+Szczecin,023216562000,podmioty_regon,2016,1700.0,False
+Szczecin,023216562000,podmioty_regon,2017,1727.0,False
+Szczecin,023216562000,podmioty_regon,2018,1716.0,False
+Szczecin,023216562000,podmioty_regon,2019,1721.0,False
+Szczecin,023216562000,podmioty_regon,2020,1781.0,False
+Szczecin,023216562000,podmioty_regon,2021,1832.0,False
+Szczecin,023216562000,podmioty_regon,2022,1892.0,False
+Szczecin,023216562000,podmioty_regon,2023,1939.0,False
+Szczecin,023216562000,podmioty_regon,2024,1989.0,False
+Szczecin,023216562000,podmioty_regon,2025,2044.0,False
+Toruń,040410663000,podmioty_regon,2011,1171.0,False
+Toruń,040410663000,podmioty_regon,2012,1209.0,False
+Toruń,040410663000,podmioty_regon,2013,1247.0,False
+Toruń,040410663000,podmioty_regon,2014,1265.0,False
+Toruń,040410663000,podmioty_regon,2015,1280.0,False
+Toruń,040410663000,podmioty_regon,2016,1290.0,False
+Toruń,040410663000,podmioty_regon,2017,1295.0,False
+Toruń,040410663000,podmioty_regon,2018,1293.0,False
+Toruń,040410663000,podmioty_regon,2019,1313.0,False
+Toruń,040410663000,podmioty_regon,2020,1370.0,False
+Toruń,040410663000,podmioty_regon,2021,1419.0,False
+Toruń,040410663000,podmioty_regon,2022,1450.0,False
+Toruń,040410663000,podmioty_regon,2023,1484.0,False
+Toruń,040410663000,podmioty_regon,2024,1531.0,False
+Toruń,040410663000,podmioty_regon,2025,1574.0,False
+Warszawa,071412865000,podmioty_regon,2011,1995.0,False
+Warszawa,071412865000,podmioty_regon,2012,2070.0,False
+Warszawa,071412865000,podmioty_regon,2013,2154.0,False
+Warszawa,071412865000,podmioty_regon,2014,2210.0,False
+Warszawa,071412865000,podmioty_regon,2015,2301.0,False
+Warszawa,071412865000,podmioty_regon,2016,2391.0,False
+Warszawa,071412865000,podmioty_regon,2017,2463.0,False
+Warszawa,071412865000,podmioty_regon,2018,2440.0,False
+Warszawa,071412865000,podmioty_regon,2019,2548.0,False
+Warszawa,071412865000,podmioty_regon,2020,2553.0,False
+Warszawa,071412865000,podmioty_regon,2021,2679.0,False
+Warszawa,071412865000,podmioty_regon,2022,2822.0,False
+Warszawa,071412865000,podmioty_regon,2023,2969.0,False
+Warszawa,071412865000,podmioty_regon,2024,3098.0,False
+Warszawa,071412865000,podmioty_regon,2025,3209.0,False
+Wrocław,030210564000,podmioty_regon,2011,1605.0,False
+Wrocław,030210564000,podmioty_regon,2012,1665.0,False
+Wrocław,030210564000,podmioty_regon,2013,1714.0,False
+Wrocław,030210564000,podmioty_regon,2014,1739.0,False
+Wrocław,030210564000,podmioty_regon,2015,1781.0,False
+Wrocław,030210564000,podmioty_regon,2016,1826.0,False
+Wrocław,030210564000,podmioty_regon,2017,1882.0,False
+Wrocław,030210564000,podmioty_regon,2018,1915.0,False
+Wrocław,030210564000,podmioty_regon,2019,1909.0,False
+Wrocław,030210564000,podmioty_regon,2020,1893.0,False
+Wrocław,030210564000,podmioty_regon,2021,1984.0,False
+Wrocław,030210564000,podmioty_regon,2022,2101.0,False
+Wrocław,030210564000,podmioty_regon,2023,2205.0,False
+Wrocław,030210564000,podmioty_regon,2024,2302.0,False
+Wrocław,030210564000,podmioty_regon,2025,2395.0,False
+Zielona Góra,020811462000,podmioty_regon,2011,1342.0,False
+Zielona Góra,020811462000,podmioty_regon,2012,1446.0,False
+Zielona Góra,020811462000,podmioty_regon,2013,1497.0,False
+Zielona Góra,020811462000,podmioty_regon,2014,1506.0,False
+Zielona Góra,020811462000,podmioty_regon,2015,1509.0,False
+Zielona Góra,020811462000,podmioty_regon,2016,1517.0,False
+Zielona Góra,020811462000,podmioty_regon,2017,1529.0,False
+Zielona Góra,020811462000,podmioty_regon,2018,1509.0,False
+Zielona Góra,020811462000,podmioty_regon,2019,1552.0,False
+Zielona Góra,020811462000,podmioty_regon,2020,1622.0,False
+Zielona Góra,020811462000,podmioty_regon,2021,1689.0,False
+Zielona Góra,020811462000,podmioty_regon,2022,1747.0,False
+Zielona Góra,020811462000,podmioty_regon,2023,1812.0,False
+Zielona Góra,020811462000,podmioty_regon,2024,1881.0,False
+Zielona Góra,020811462000,podmioty_regon,2025,1922.0,False
+Łódź,051011661000,podmioty_regon,2011,1197.0,False
+Łódź,051011661000,podmioty_regon,2012,1244.0,False
+Łódź,051011661000,podmioty_regon,2013,1276.0,False
+Łódź,051011661000,podmioty_regon,2014,1296.0,False
+Łódź,051011661000,podmioty_regon,2015,1315.0,False
+Łódź,051011661000,podmioty_regon,2016,1331.0,False
+Łódź,051011661000,podmioty_regon,2017,1353.0,False
+Łódź,051011661000,podmioty_regon,2018,1350.0,False
+Łódź,051011661000,podmioty_regon,2019,1384.0,False
+Łódź,051011661000,podmioty_regon,2020,1428.0,False
+Łódź,051011661000,podmioty_regon,2021,1493.0,False
+Łódź,051011661000,podmioty_regon,2022,1552.0,False
+Łódź,051011661000,podmioty_regon,2023,1597.0,False
+Łódź,051011661000,podmioty_regon,2024,1646.0,False
+Łódź,051011661000,podmioty_regon,2025,1703.0,False
+Białystok,062013761000,wynagrodzenie_wzgledne,2011,92.7,False
+Białystok,062013761000,wynagrodzenie_wzgledne,2012,93.3,False
+Białystok,062013761000,wynagrodzenie_wzgledne,2013,93.5,False
+Białystok,062013761000,wynagrodzenie_wzgledne,2014,92.6,False
+Białystok,062013761000,wynagrodzenie_wzgledne,2015,92.6,False
+Białystok,062013761000,wynagrodzenie_wzgledne,2016,92.5,False
+Białystok,062013761000,wynagrodzenie_wzgledne,2017,92.0,False
+Białystok,062013761000,wynagrodzenie_wzgledne,2018,90.9,False
 Białystok,062013761000,wynagrodzenie_wzgledne,2019,91.6,False
 Białystok,062013761000,wynagrodzenie_wzgledne,2020,92.8,False
 Białystok,062013761000,wynagrodzenie_wzgledne,2021,94.2,False
 Białystok,062013761000,wynagrodzenie_wzgledne,2022,92.2,False
 Białystok,062013761000,wynagrodzenie_wzgledne,2023,93.3,False
+Białystok,062013761000,wynagrodzenie_wzgledne,2024,96.0,False
+Białystok,062013761000,wynagrodzenie_wzgledne,2025,96.9,False
+Bydgoszcz,040410661000,wynagrodzenie_wzgledne,2011,92.8,False
+Bydgoszcz,040410661000,wynagrodzenie_wzgledne,2012,92.6,False
+Bydgoszcz,040410661000,wynagrodzenie_wzgledne,2013,92.6,False
+Bydgoszcz,040410661000,wynagrodzenie_wzgledne,2014,91.9,False
+Bydgoszcz,040410661000,wynagrodzenie_wzgledne,2015,92.8,False
+Bydgoszcz,040410661000,wynagrodzenie_wzgledne,2016,92.1,False
+Bydgoszcz,040410661000,wynagrodzenie_wzgledne,2017,92.4,False
+Bydgoszcz,040410661000,wynagrodzenie_wzgledne,2018,92.7,False
 Bydgoszcz,040410661000,wynagrodzenie_wzgledne,2019,95.7,False
 Bydgoszcz,040410661000,wynagrodzenie_wzgledne,2020,95.1,False
 Bydgoszcz,040410661000,wynagrodzenie_wzgledne,2021,97.5,False
 Bydgoszcz,040410661000,wynagrodzenie_wzgledne,2022,96.0,False
 Bydgoszcz,040410661000,wynagrodzenie_wzgledne,2023,98.5,False
+Bydgoszcz,040410661000,wynagrodzenie_wzgledne,2024,97.9,False
+Bydgoszcz,040410661000,wynagrodzenie_wzgledne,2025,98.3,False
+Gdańsk,042214361000,wynagrodzenie_wzgledne,2011,119.4,False
+Gdańsk,042214361000,wynagrodzenie_wzgledne,2012,117.8,False
+Gdańsk,042214361000,wynagrodzenie_wzgledne,2013,117.7,False
+Gdańsk,042214361000,wynagrodzenie_wzgledne,2014,120.2,False
+Gdańsk,042214361000,wynagrodzenie_wzgledne,2015,120.3,False
+Gdańsk,042214361000,wynagrodzenie_wzgledne,2016,119.3,False
+Gdańsk,042214361000,wynagrodzenie_wzgledne,2017,117.3,False
+Gdańsk,042214361000,wynagrodzenie_wzgledne,2018,116.7,False
 Gdańsk,042214361000,wynagrodzenie_wzgledne,2019,118.8,False
 Gdańsk,042214361000,wynagrodzenie_wzgledne,2020,117.5,False
 Gdańsk,042214361000,wynagrodzenie_wzgledne,2021,118.1,False
 Gdańsk,042214361000,wynagrodzenie_wzgledne,2022,117.5,False
 Gdańsk,042214361000,wynagrodzenie_wzgledne,2023,117.4,False
+Gdańsk,042214361000,wynagrodzenie_wzgledne,2024,117.1,False
+Gdańsk,042214361000,wynagrodzenie_wzgledne,2025,116.9,False
+Gorzów Wielkopolski,020811361000,wynagrodzenie_wzgledne,2011,85.3,False
+Gorzów Wielkopolski,020811361000,wynagrodzenie_wzgledne,2012,85.4,False
+Gorzów Wielkopolski,020811361000,wynagrodzenie_wzgledne,2013,85.4,False
+Gorzów Wielkopolski,020811361000,wynagrodzenie_wzgledne,2014,85.7,False
+Gorzów Wielkopolski,020811361000,wynagrodzenie_wzgledne,2015,85.1,False
+Gorzów Wielkopolski,020811361000,wynagrodzenie_wzgledne,2016,85.5,False
+Gorzów Wielkopolski,020811361000,wynagrodzenie_wzgledne,2017,86.9,False
+Gorzów Wielkopolski,020811361000,wynagrodzenie_wzgledne,2018,87.4,False
 Gorzów Wielkopolski,020811361000,wynagrodzenie_wzgledne,2019,86.8,False
 Gorzów Wielkopolski,020811361000,wynagrodzenie_wzgledne,2020,86.7,False
 Gorzów Wielkopolski,020811361000,wynagrodzenie_wzgledne,2021,87.4,False
 Gorzów Wielkopolski,020811361000,wynagrodzenie_wzgledne,2022,87.8,False
 Gorzów Wielkopolski,020811361000,wynagrodzenie_wzgledne,2023,88.4,False
+Gorzów Wielkopolski,020811361000,wynagrodzenie_wzgledne,2024,88.6,False
+Gorzów Wielkopolski,020811361000,wynagrodzenie_wzgledne,2025,89.1,False
+Katowice,012414869000,wynagrodzenie_wzgledne,2011,138.3,False
+Katowice,012414869000,wynagrodzenie_wzgledne,2012,132.6,False
+Katowice,012414869000,wynagrodzenie_wzgledne,2013,135.9,False
+Katowice,012414869000,wynagrodzenie_wzgledne,2014,129.9,False
+Katowice,012414869000,wynagrodzenie_wzgledne,2015,126.8,False
+Katowice,012414869000,wynagrodzenie_wzgledne,2016,122.9,False
+Katowice,012414869000,wynagrodzenie_wzgledne,2017,116.8,False
+Katowice,012414869000,wynagrodzenie_wzgledne,2018,117.9,False
 Katowice,012414869000,wynagrodzenie_wzgledne,2019,119.2,False
 Katowice,012414869000,wynagrodzenie_wzgledne,2020,118.2,False
 Katowice,012414869000,wynagrodzenie_wzgledne,2021,115.4,False
 Katowice,012414869000,wynagrodzenie_wzgledne,2022,119.6,False
 Katowice,012414869000,wynagrodzenie_wzgledne,2023,119.9,False
+Katowice,012414869000,wynagrodzenie_wzgledne,2024,116.5,False
+Katowice,012414869000,wynagrodzenie_wzgledne,2025,115.2,False
+Kielce,052615261000,wynagrodzenie_wzgledne,2011,93.3,False
+Kielce,052615261000,wynagrodzenie_wzgledne,2012,92.6,False
+Kielce,052615261000,wynagrodzenie_wzgledne,2013,92.8,False
+Kielce,052615261000,wynagrodzenie_wzgledne,2014,91.6,False
+Kielce,052615261000,wynagrodzenie_wzgledne,2015,92.6,False
+Kielce,052615261000,wynagrodzenie_wzgledne,2016,91.4,False
+Kielce,052615261000,wynagrodzenie_wzgledne,2017,92.7,False
+Kielce,052615261000,wynagrodzenie_wzgledne,2018,92.9,False
 Kielce,052615261000,wynagrodzenie_wzgledne,2019,94.2,False
 Kielce,052615261000,wynagrodzenie_wzgledne,2020,94.5,False
 Kielce,052615261000,wynagrodzenie_wzgledne,2021,94.1,False
 Kielce,052615261000,wynagrodzenie_wzgledne,2022,92.2,False
 Kielce,052615261000,wynagrodzenie_wzgledne,2023,93.0,False
+Kielce,052615261000,wynagrodzenie_wzgledne,2024,95.2,False
+Kielce,052615261000,wynagrodzenie_wzgledne,2025,96.1,False
+Kraków,011212161000,wynagrodzenie_wzgledne,2011,102.7,False
+Kraków,011212161000,wynagrodzenie_wzgledne,2012,103.6,False
+Kraków,011212161000,wynagrodzenie_wzgledne,2013,103.1,False
+Kraków,011212161000,wynagrodzenie_wzgledne,2014,103.7,False
+Kraków,011212161000,wynagrodzenie_wzgledne,2015,106.8,False
+Kraków,011212161000,wynagrodzenie_wzgledne,2016,108.0,False
+Kraków,011212161000,wynagrodzenie_wzgledne,2017,109.7,False
+Kraków,011212161000,wynagrodzenie_wzgledne,2018,111.0,False
 Kraków,011212161000,wynagrodzenie_wzgledne,2019,113.5,False
 Kraków,011212161000,wynagrodzenie_wzgledne,2020,117.4,False
 Kraków,011212161000,wynagrodzenie_wzgledne,2021,120.0,False
 Kraków,011212161000,wynagrodzenie_wzgledne,2022,121.7,False
 Kraków,011212161000,wynagrodzenie_wzgledne,2023,121.4,False
+Kraków,011212161000,wynagrodzenie_wzgledne,2024,121.1,False
+Kraków,011212161000,wynagrodzenie_wzgledne,2025,121.7,False
+Lublin,060611163000,wynagrodzenie_wzgledne,2011,99.5,False
+Lublin,060611163000,wynagrodzenie_wzgledne,2012,99.1,False
+Lublin,060611163000,wynagrodzenie_wzgledne,2013,98.5,False
+Lublin,060611163000,wynagrodzenie_wzgledne,2014,98.8,False
+Lublin,060611163000,wynagrodzenie_wzgledne,2015,97.8,False
+Lublin,060611163000,wynagrodzenie_wzgledne,2016,97.2,False
+Lublin,060611163000,wynagrodzenie_wzgledne,2017,97.9,False
+Lublin,060611163000,wynagrodzenie_wzgledne,2018,97.4,False
 Lublin,060611163000,wynagrodzenie_wzgledne,2019,97.6,False
 Lublin,060611163000,wynagrodzenie_wzgledne,2020,98.0,False
 Lublin,060611163000,wynagrodzenie_wzgledne,2021,97.2,False
 Lublin,060611163000,wynagrodzenie_wzgledne,2022,95.5,False
 Lublin,060611163000,wynagrodzenie_wzgledne,2023,98.0,False
+Lublin,060611163000,wynagrodzenie_wzgledne,2024,98.6,False
+Lublin,060611163000,wynagrodzenie_wzgledne,2025,99.0,False
+Olsztyn,042815662000,wynagrodzenie_wzgledne,2011,97.8,False
+Olsztyn,042815662000,wynagrodzenie_wzgledne,2012,97.5,False
+Olsztyn,042815662000,wynagrodzenie_wzgledne,2013,97.9,False
+Olsztyn,042815662000,wynagrodzenie_wzgledne,2014,98.8,False
+Olsztyn,042815662000,wynagrodzenie_wzgledne,2015,98.9,False
+Olsztyn,042815662000,wynagrodzenie_wzgledne,2016,99.2,False
+Olsztyn,042815662000,wynagrodzenie_wzgledne,2017,97.8,False
+Olsztyn,042815662000,wynagrodzenie_wzgledne,2018,96.1,False
 Olsztyn,042815662000,wynagrodzenie_wzgledne,2019,96.9,False
 Olsztyn,042815662000,wynagrodzenie_wzgledne,2020,98.5,False
 Olsztyn,042815662000,wynagrodzenie_wzgledne,2021,98.4,False
 Olsztyn,042815662000,wynagrodzenie_wzgledne,2022,97.0,False
 Olsztyn,042815662000,wynagrodzenie_wzgledne,2023,97.3,False
+Olsztyn,042815662000,wynagrodzenie_wzgledne,2024,99.8,False
+Olsztyn,042815662000,wynagrodzenie_wzgledne,2025,99.2,False
+Opole,031613261000,wynagrodzenie_wzgledne,2011,102.5,False
+Opole,031613261000,wynagrodzenie_wzgledne,2012,100.7,False
+Opole,031613261000,wynagrodzenie_wzgledne,2013,99.9,False
+Opole,031613261000,wynagrodzenie_wzgledne,2014,100.1,False
+Opole,031613261000,wynagrodzenie_wzgledne,2015,101.8,False
+Opole,031613261000,wynagrodzenie_wzgledne,2016,102.0,False
+Opole,031613261000,wynagrodzenie_wzgledne,2017,101.9,False
+Opole,031613261000,wynagrodzenie_wzgledne,2018,99.2,False
 Opole,031613261000,wynagrodzenie_wzgledne,2019,99.3,False
 Opole,031613261000,wynagrodzenie_wzgledne,2020,100.0,False
 Opole,031613261000,wynagrodzenie_wzgledne,2021,100.2,False
 Opole,031613261000,wynagrodzenie_wzgledne,2022,97.8,False
 Opole,031613261000,wynagrodzenie_wzgledne,2023,99.0,False
+Opole,031613261000,wynagrodzenie_wzgledne,2024,99.2,False
+Opole,031613261000,wynagrodzenie_wzgledne,2025,101.0,False
+Poznań,023016264000,wynagrodzenie_wzgledne,2011,110.0,False
+Poznań,023016264000,wynagrodzenie_wzgledne,2012,110.0,False
+Poznań,023016264000,wynagrodzenie_wzgledne,2013,109.8,False
+Poznań,023016264000,wynagrodzenie_wzgledne,2014,108.8,False
+Poznań,023016264000,wynagrodzenie_wzgledne,2015,109.6,False
+Poznań,023016264000,wynagrodzenie_wzgledne,2016,111.2,False
+Poznań,023016264000,wynagrodzenie_wzgledne,2017,111.8,False
+Poznań,023016264000,wynagrodzenie_wzgledne,2018,110.8,False
 Poznań,023016264000,wynagrodzenie_wzgledne,2019,110.3,False
 Poznań,023016264000,wynagrodzenie_wzgledne,2020,110.5,False
 Poznań,023016264000,wynagrodzenie_wzgledne,2021,111.0,False
 Poznań,023016264000,wynagrodzenie_wzgledne,2022,109.8,False
 Poznań,023016264000,wynagrodzenie_wzgledne,2023,109.3,False
+Poznań,023016264000,wynagrodzenie_wzgledne,2024,110.0,False
+Poznań,023016264000,wynagrodzenie_wzgledne,2025,109.8,False
+Rzeszów,061813563000,wynagrodzenie_wzgledne,2011,97.4,False
+Rzeszów,061813563000,wynagrodzenie_wzgledne,2012,98.9,False
+Rzeszów,061813563000,wynagrodzenie_wzgledne,2013,99.5,False
+Rzeszów,061813563000,wynagrodzenie_wzgledne,2014,102.1,False
+Rzeszów,061813563000,wynagrodzenie_wzgledne,2015,102.0,False
+Rzeszów,061813563000,wynagrodzenie_wzgledne,2016,100.7,False
+Rzeszów,061813563000,wynagrodzenie_wzgledne,2017,99.6,False
+Rzeszów,061813563000,wynagrodzenie_wzgledne,2018,99.3,False
 Rzeszów,061813563000,wynagrodzenie_wzgledne,2019,98.8,False
 Rzeszów,061813563000,wynagrodzenie_wzgledne,2020,99.9,False
 Rzeszów,061813563000,wynagrodzenie_wzgledne,2021,101.2,False
 Rzeszów,061813563000,wynagrodzenie_wzgledne,2022,97.1,False
 Rzeszów,061813563000,wynagrodzenie_wzgledne,2023,97.8,False
+Rzeszów,061813563000,wynagrodzenie_wzgledne,2024,100.6,False
+Rzeszów,061813563000,wynagrodzenie_wzgledne,2025,101.6,False
+Szczecin,023216562000,wynagrodzenie_wzgledne,2011,103.8,False
+Szczecin,023216562000,wynagrodzenie_wzgledne,2012,103.7,False
+Szczecin,023216562000,wynagrodzenie_wzgledne,2013,103.9,False
+Szczecin,023216562000,wynagrodzenie_wzgledne,2014,104.3,False
+Szczecin,023216562000,wynagrodzenie_wzgledne,2015,105.6,False
+Szczecin,023216562000,wynagrodzenie_wzgledne,2016,105.8,False
+Szczecin,023216562000,wynagrodzenie_wzgledne,2017,104.5,False
+Szczecin,023216562000,wynagrodzenie_wzgledne,2018,103.6,False
 Szczecin,023216562000,wynagrodzenie_wzgledne,2019,104.4,False
 Szczecin,023216562000,wynagrodzenie_wzgledne,2020,103.1,False
 Szczecin,023216562000,wynagrodzenie_wzgledne,2021,104.1,False
 Szczecin,023216562000,wynagrodzenie_wzgledne,2022,103.6,False
 Szczecin,023216562000,wynagrodzenie_wzgledne,2023,104.5,False
+Szczecin,023216562000,wynagrodzenie_wzgledne,2024,104.8,False
+Szczecin,023216562000,wynagrodzenie_wzgledne,2025,105.6,False
+Toruń,040410663000,wynagrodzenie_wzgledne,2011,94.2,False
+Toruń,040410663000,wynagrodzenie_wzgledne,2012,94.7,False
+Toruń,040410663000,wynagrodzenie_wzgledne,2013,95.9,False
+Toruń,040410663000,wynagrodzenie_wzgledne,2014,96.8,False
+Toruń,040410663000,wynagrodzenie_wzgledne,2015,96.2,False
+Toruń,040410663000,wynagrodzenie_wzgledne,2016,97.2,False
+Toruń,040410663000,wynagrodzenie_wzgledne,2017,96.8,False
+Toruń,040410663000,wynagrodzenie_wzgledne,2018,95.8,False
 Toruń,040410663000,wynagrodzenie_wzgledne,2019,96.1,False
 Toruń,040410663000,wynagrodzenie_wzgledne,2020,96.5,False
 Toruń,040410663000,wynagrodzenie_wzgledne,2021,97.3,False
 Toruń,040410663000,wynagrodzenie_wzgledne,2022,96.2,False
 Toruń,040410663000,wynagrodzenie_wzgledne,2023,96.2,False
+Toruń,040410663000,wynagrodzenie_wzgledne,2024,96.5,False
+Toruń,040410663000,wynagrodzenie_wzgledne,2025,96.9,False
+Warszawa,071412865000,wynagrodzenie_wzgledne,2011,136.2,False
+Warszawa,071412865000,wynagrodzenie_wzgledne,2012,135.6,False
+Warszawa,071412865000,wynagrodzenie_wzgledne,2013,134.8,False
+Warszawa,071412865000,wynagrodzenie_wzgledne,2014,134.5,False
+Warszawa,071412865000,wynagrodzenie_wzgledne,2015,134.7,False
+Warszawa,071412865000,wynagrodzenie_wzgledne,2016,133.8,False
+Warszawa,071412865000,wynagrodzenie_wzgledne,2017,133.8,False
+Warszawa,071412865000,wynagrodzenie_wzgledne,2018,133.1,False
 Warszawa,071412865000,wynagrodzenie_wzgledne,2019,131.3,False
 Warszawa,071412865000,wynagrodzenie_wzgledne,2020,129.4,False
 Warszawa,071412865000,wynagrodzenie_wzgledne,2021,128.1,False
 Warszawa,071412865000,wynagrodzenie_wzgledne,2022,127.4,False
 Warszawa,071412865000,wynagrodzenie_wzgledne,2023,126.7,False
+Warszawa,071412865000,wynagrodzenie_wzgledne,2024,124.2,False
+Warszawa,071412865000,wynagrodzenie_wzgledne,2025,124.6,False
+Wrocław,030210564000,wynagrodzenie_wzgledne,2011,105.6,False
+Wrocław,030210564000,wynagrodzenie_wzgledne,2012,104.8,False
+Wrocław,030210564000,wynagrodzenie_wzgledne,2013,106.5,False
+Wrocław,030210564000,wynagrodzenie_wzgledne,2014,108.3,False
+Wrocław,030210564000,wynagrodzenie_wzgledne,2015,110.1,False
+Wrocław,030210564000,wynagrodzenie_wzgledne,2016,111.9,False
+Wrocław,030210564000,wynagrodzenie_wzgledne,2017,112.0,False
+Wrocław,030210564000,wynagrodzenie_wzgledne,2018,110.4,False
 Wrocław,030210564000,wynagrodzenie_wzgledne,2019,111.1,False
 Wrocław,030210564000,wynagrodzenie_wzgledne,2020,111.2,False
 Wrocław,030210564000,wynagrodzenie_wzgledne,2021,111.5,False
 Wrocław,030210564000,wynagrodzenie_wzgledne,2022,110.2,False
 Wrocław,030210564000,wynagrodzenie_wzgledne,2023,109.7,False
+Wrocław,030210564000,wynagrodzenie_wzgledne,2024,109.2,False
+Wrocław,030210564000,wynagrodzenie_wzgledne,2025,108.3,False
+Zielona Góra,020811462000,wynagrodzenie_wzgledne,2011,89.6,False
+Zielona Góra,020811462000,wynagrodzenie_wzgledne,2012,89.5,False
+Zielona Góra,020811462000,wynagrodzenie_wzgledne,2013,86.7,False
+Zielona Góra,020811462000,wynagrodzenie_wzgledne,2014,89.4,False
+Zielona Góra,020811462000,wynagrodzenie_wzgledne,2015,89.9,False
+Zielona Góra,020811462000,wynagrodzenie_wzgledne,2016,91.4,False
+Zielona Góra,020811462000,wynagrodzenie_wzgledne,2017,92.2,False
+Zielona Góra,020811462000,wynagrodzenie_wzgledne,2018,91.4,False
 Zielona Góra,020811462000,wynagrodzenie_wzgledne,2019,94.4,False
 Zielona Góra,020811462000,wynagrodzenie_wzgledne,2020,94.4,False
 Zielona Góra,020811462000,wynagrodzenie_wzgledne,2021,94.9,False
 Zielona Góra,020811462000,wynagrodzenie_wzgledne,2022,96.4,False
 Zielona Góra,020811462000,wynagrodzenie_wzgledne,2023,98.6,False
+Zielona Góra,020811462000,wynagrodzenie_wzgledne,2024,100.6,False
+Zielona Góra,020811462000,wynagrodzenie_wzgledne,2025,99.2,False
+Łódź,051011661000,wynagrodzenie_wzgledne,2011,94.5,False
+Łódź,051011661000,wynagrodzenie_wzgledne,2012,95.3,False
+Łódź,051011661000,wynagrodzenie_wzgledne,2013,95.7,False
+Łódź,051011661000,wynagrodzenie_wzgledne,2014,95.8,False
+Łódź,051011661000,wynagrodzenie_wzgledne,2015,97.5,False
+Łódź,051011661000,wynagrodzenie_wzgledne,2016,98.6,False
+Łódź,051011661000,wynagrodzenie_wzgledne,2017,98.6,False
+Łódź,051011661000,wynagrodzenie_wzgledne,2018,98.9,False
 Łódź,051011661000,wynagrodzenie_wzgledne,2019,99.9,False
 Łódź,051011661000,wynagrodzenie_wzgledne,2020,99.8,False
 Łódź,051011661000,wynagrodzenie_wzgledne,2021,101.0,False
 Łódź,051011661000,wynagrodzenie_wzgledne,2022,98.9,False
 Łódź,051011661000,wynagrodzenie_wzgledne,2023,99.4,False
+Łódź,051011661000,wynagrodzenie_wzgledne,2024,99.9,False
+Łódź,051011661000,wynagrodzenie_wzgledne,2025,100.0,False
