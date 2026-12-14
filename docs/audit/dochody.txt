@@ -1,0 +1,192 @@
+1649965	poziom=5	udziały w podatkach stanowiących dochody budżetu państwa razem | 	[zł]	temat=P1523
+3509	poziom=5	udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych | 	[zł]	temat=P1523
+52364	poziom=5	udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych | 	[zł]	temat=P1523
+3510	poziom=5	dochody z majątku | 	[zł]	temat=P1523
+76358	poziom=5	dochody z majątku - dochody z najmu i dzierżawy oraz innych umów o podobnym charakterze | 	[zł]	temat=P1523
+3511	poziom=5	pozostałe dochody | 	[zł]	temat=P1523
+1649966	poziom=5	pozostałe dochody - wpływy z usług | 	[zł]	temat=P1523
+101143	poziom=5	pozostałe dochody - środki na dofinansowanie własnych zadań pozyskane z innych źródeł - razem | 	[zł]	temat=P1523
+101144	poziom=5	pozostałe dochody - środki na dofinansowanie własnych zadań pozyskane z innych źródeł - inwestycyjne | 	[zł]	temat=P1523
+1649967	poziom=3	udziały w podatkach stanowiących dochody budżetu państwa razem | 	[zł]	temat=P1566
+6456	poziom=3	udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych | 	[zł]	temat=P1566
+6457	poziom=3	udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych | 	[zł]	temat=P1566
+101453	poziom=3	dochody z majątku | 	[zł]	temat=P1566
+77211	poziom=3	dochody z majątku - dochody z najmu i dzierżawy oraz innych umów o podobnym charakterze | 	[zł]	temat=P1566
+6459	poziom=3	pozostałe dochody | 	[zł]	temat=P1566
+1649968	poziom=3	pozostałe dochody - wpływy z usług | 	[zł]	temat=P1566
+101148	poziom=3	pozostałe dochody - środki na dofinansowanie własnych zadań pozyskane z innych źródeł - razem | 	[zł]	temat=P1566
+101149	poziom=3	pozostałe dochody - środki na dofinansowanie własnych zadań pozyskane z innych źródeł - inwestycyjne | 	[zł]	temat=P1566
+1936	poziom=6	uzyskujące dochody wyłącznie z produkcji rolniczej | 	[-]	temat=P1916
+1937	poziom=6	uzyskujące dochody głównie z produkcji rolniczej a dodatkowo z pozarolniczej działalności | 	[-]	temat=P1916
+1938	poziom=6	uzyskujące dochody głównie z działalności pozarolniczej a dodatkowo z rolniczej | 	[-]	temat=P1916
+10041	poziom=6	dochody z własności | ogółem	[gosp.]	temat=P2123
+10042	poziom=6	dochody z własności | 1	[gosp.]	temat=P2123
+10043	poziom=6	dochody z własności | 2	[gosp.]	temat=P2123
+10044	poziom=6	dochody z własności | 3	[gosp.]	temat=P2123
+10045	poziom=6	dochody z własności | 4 i więcej	[gosp.]	temat=P2123
+10046	poziom=6	dochody z najmu | ogółem	[gosp.]	temat=P2123
+10047	poziom=6	dochody z najmu | 1	[gosp.]	temat=P2123
+10048	poziom=6	dochody z najmu | 2	[gosp.]	temat=P2123
+10049	poziom=6	dochody z najmu | 3	[gosp.]	temat=P2123
+10050	poziom=6	dochody z najmu | 4 i więcej	[gosp.]	temat=P2123
+60504	poziom=5	dochody własne | 	[zł]	temat=P2410
+149135	poziom=5	dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych | 	[zł]	temat=P2410
+149134	poziom=5	dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych | 	[zł]	temat=P2410
+60509	poziom=3	dochody własne | 	[zł]	temat=P2412
+149138	poziom=3	dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych | 	[zł]	temat=P2412
+149137	poziom=3	dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych | 	[zł]	temat=P2412
+65779	poziom=3	dochody pierwotne brutto ogółem | 	[mln zł]	temat=P2547
+65780	poziom=3	dochody pierwotne brutto na 1 mieszkańca | 	[zł]	temat=P2548
+65781	poziom=3	dochody pierwotne brutto na 1 mieszkańca, Polska = 100 | 	[%]	temat=P2548
+65782	poziom=3	dochody do dyspozycji brutto ogółem | 	[mln zł]	temat=P2549
+65783	poziom=3	dochody do dyspozycji brutto na 1 mieszkańca | 	[zł]	temat=P2550
+65784	poziom=3	dochody do dyspozycji brutto na 1 mieszkańca, Polska = 100 | 	[%]	temat=P2550
+76067	poziom=6	gminy łącznie z miastami na prawach powiatu | dochody podatkowe - podatek rolny	[zł]	temat=P2622
+101127	poziom=6	gminy łącznie z miastami na prawach powiatu | dochody podatkowe - podatek leśny	[zł]	temat=P2622
+76077	poziom=6	gminy łącznie z miastami na prawach powiatu | dochody podatkowe - podatek od nieruchomości	[zł]	temat=P2622
+76074	poziom=6	gminy łącznie z miastami na prawach powiatu | dochody podatkowe - podatek od środków transportowych	[zł]	temat=P2622
+1601740	poziom=6	gminy łącznie z miastami na prawach powiatu | dochody podatkowe - podatek od spadków i darowizn	[zł]	temat=P2622
+76040	poziom=6	gminy łącznie z miastami na prawach powiatu | dochody podatkowe - podatek od czynności cywilnoprawnych	[zł]	temat=P2622
+395080	poziom=6	gminy łącznie z miastami na prawach powiatu | dochody podatkowe - podatek od działalności gospodarczej osób fizycznych, opłacany w formie karty podatkowej	[zł]	temat=P2622
+77174	poziom=6	gminy łącznie z miastami na prawach powiatu | dochody podatkowe - ustalone i pobierane na podstawie odrębnych ustaw	[zł]	temat=P2622
+76049	poziom=6	gminy łącznie z miastami na prawach powiatu | udziały w podatkach stanowiących dochody budżetu państwa razem	[zł]	temat=P2622
+76046	poziom=6	gminy łącznie z miastami na prawach powiatu | udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych	[zł]	temat=P2622
+76043	poziom=6	gminy łącznie z miastami na prawach powiatu | udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych	[zł]	temat=P2622
+76052	poziom=6	gminy łącznie z miastami na prawach powiatu | pozostałe dochody - wpływy z usług	[zł]	temat=P2622
+76058	poziom=6	gminy łącznie z miastami na prawach powiatu | dochody z majątku	[zł]	temat=P2622
+76055	poziom=6	gminy łącznie z miastami na prawach powiatu | dochody z majątku - wpływy z usług	[zł]	temat=P2622
+76387	poziom=6	gminy łącznie z miastami na prawach powiatu | dochody z majątku - dochody z najmu i dzierżawy oraz innych umów o podobnym charakterze	[zł]	temat=P2622
+148534	poziom=6	gminy łącznie z miastami na prawach powiatu | pozostałe dochody - środki na dofinansowanie własnych zadań pozyskane z innych źródeł - razem	[zł]	temat=P2622
+148531	poziom=6	gminy łącznie z miastami na prawach powiatu | pozostałe dochody - środki na dofinansowanie własnych zadań pozyskane z innych źródeł - inwestycyjne	[zł]	temat=P2622
+76078	poziom=6	gminy bez miast na prawach powiatu | dochody podatkowe - podatek rolny	[zł]	temat=P2622
+101125	poziom=6	gminy bez miast na prawach powiatu | dochody podatkowe - podatek leśny	[zł]	temat=P2622
+76075	poziom=6	gminy bez miast na prawach powiatu | dochody podatkowe - podatek od nieruchomości	[zł]	temat=P2622
+76072	poziom=6	gminy bez miast na prawach powiatu | dochody podatkowe - podatek od środków transportowych	[zł]	temat=P2622
+1601742	poziom=6	gminy bez miast na prawach powiatu | dochody podatkowe - podatek od spadków i darowizn	[zł]	temat=P2622
+76038	poziom=6	gminy bez miast na prawach powiatu | dochody podatkowe - podatek od czynności cywilnoprawnych	[zł]	temat=P2622
+395082	poziom=6	gminy bez miast na prawach powiatu | dochody podatkowe - podatek od działalności gospodarczej osób fizycznych, opłacany w formie karty podatkowej	[zł]	temat=P2622
+77172	poziom=6	gminy bez miast na prawach powiatu | dochody podatkowe - ustalone i pobierane na podstawie odrębnych ustaw	[zł]	temat=P2622
+76047	poziom=6	gminy bez miast na prawach powiatu | udziały w podatkach stanowiących dochody budżetu państwa razem	[zł]	temat=P2622
+76044	poziom=6	gminy bez miast na prawach powiatu | udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych	[zł]	temat=P2622
+76041	poziom=6	gminy bez miast na prawach powiatu | udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych	[zł]	temat=P2622
+76050	poziom=6	gminy bez miast na prawach powiatu | pozostałe dochody - wpływy z usług	[zł]	temat=P2622
+76056	poziom=6	gminy bez miast na prawach powiatu | dochody z majątku	[zł]	temat=P2622
+76053	poziom=6	gminy bez miast na prawach powiatu | dochody z majątku - wpływy z usług	[zł]	temat=P2622
+76385	poziom=6	gminy bez miast na prawach powiatu | dochody z majątku - dochody z najmu i dzierżawy oraz innych umów o podobnym charakterze	[zł]	temat=P2622
+148532	poziom=6	gminy bez miast na prawach powiatu | pozostałe dochody - środki na dofinansowanie własnych zadań pozyskane z innych źródeł - razem	[zł]	temat=P2622
+148535	poziom=6	gminy bez miast na prawach powiatu | pozostałe dochody - środki na dofinansowanie własnych zadań pozyskane z innych źródeł - inwestycyjne	[zł]	temat=P2622
+76079	poziom=6	miasta na prawach powiatu | dochody podatkowe - podatek rolny	[zł]	temat=P2622
+101126	poziom=6	miasta na prawach powiatu | dochody podatkowe - podatek leśny	[zł]	temat=P2622
+76076	poziom=6	miasta na prawach powiatu | dochody podatkowe - podatek od nieruchomości	[zł]	temat=P2622
+76073	poziom=6	miasta na prawach powiatu | dochody podatkowe - podatek od środków transportowych	[zł]	temat=P2622
+1601744	poziom=6	miasta na prawach powiatu | dochody podatkowe - podatek od spadków i darowizn	[zł]	temat=P2622
+76039	poziom=6	miasta na prawach powiatu | dochody podatkowe - podatek od czynności cywilnoprawnych	[zł]	temat=P2622
+395081	poziom=6	miasta na prawach powiatu | dochody podatkowe - podatek od działalności gospodarczej osób fizycznych, opłacany w formie karty podatkowej	[zł]	temat=P2622
+77173	poziom=6	miasta na prawach powiatu | dochody podatkowe - ustalone i pobierane na podstawie odrębnych ustaw	[zł]	temat=P2622
+76048	poziom=6	miasta na prawach powiatu | udziały w podatkach stanowiących dochody budżetu państwa razem	[zł]	temat=P2622
+76045	poziom=6	miasta na prawach powiatu | udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych	[zł]	temat=P2622
+76042	poziom=6	miasta na prawach powiatu | udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych	[zł]	temat=P2622
+76051	poziom=6	miasta na prawach powiatu | pozostałe dochody - wpływy z usług	[zł]	temat=P2622
+76057	poziom=6	miasta na prawach powiatu | dochody z majątku	[zł]	temat=P2622
+76054	poziom=6	miasta na prawach powiatu | dochody z majątku - wpływy z usług	[zł]	temat=P2622
+76386	poziom=6	miasta na prawach powiatu | dochody z majątku - dochody z najmu i dzierżawy oraz innych umów o podobnym charakterze	[zł]	temat=P2622
+148533	poziom=6	miasta na prawach powiatu | pozostałe dochody - środki na dofinansowanie własnych zadań pozyskane z innych źródeł - razem	[zł]	temat=P2622
+148530	poziom=6	miasta na prawach powiatu | pozostałe dochody - środki na dofinansowanie własnych zadań pozyskane z innych źródeł - inwestycyjne	[zł]	temat=P2622
+76976	poziom=6	gminy łącznie z miastami na prawach powiatu | dochody własne	[zł]	temat=P2627
+76979	poziom=6	gminy łącznie z miastami na prawach powiatu | udziały w podatkach stanowiących dochody budżetu państwa razem	[zł]	temat=P2627
+149128	poziom=6	gminy łącznie z miastami na prawach powiatu | dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych	[zł]	temat=P2627
+149131	poziom=6	gminy łącznie z miastami na prawach powiatu | dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych	[zł]	temat=P2627
+76982	poziom=6	gminy łącznie z miastami na prawach powiatu | dochody własne - dochody podatkowe ustalone i pobierane na podstawie odrębnych ustaw	[zł]	temat=P2627
+76978	poziom=6	gminy bez miast na prawach powiatu | dochody własne	[zł]	temat=P2627
+76981	poziom=6	gminy bez miast na prawach powiatu | udziały w podatkach stanowiących dochody budżetu państwa razem	[zł]	temat=P2627
+149130	poziom=6	gminy bez miast na prawach powiatu | dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych	[zł]	temat=P2627
+149133	poziom=6	gminy bez miast na prawach powiatu | dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych	[zł]	temat=P2627
+76984	poziom=6	gminy bez miast na prawach powiatu | dochody własne - dochody podatkowe ustalone i pobierane na podstawie odrębnych ustaw	[zł]	temat=P2627
+76977	poziom=6	miasta na prawach powiatu | dochody własne	[zł]	temat=P2627
+76980	poziom=6	miasta na prawach powiatu | udziały w podatkach stanowiących dochody budżetu państwa razem	[zł]	temat=P2627
+149129	poziom=6	miasta na prawach powiatu | dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych	[zł]	temat=P2627
+149132	poziom=6	miasta na prawach powiatu | dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych	[zł]	temat=P2627
+76983	poziom=6	miasta na prawach powiatu | dochody własne - dochody podatkowe ustalone i pobierane na podstawie odrębnych ustaw	[zł]	temat=P2627
+196566	poziom=5	dochody razem | 	[zł]	temat=P2910
+199170	poziom=3	dochody razem | 	[zł]	temat=P2911
+199169	poziom=6	gminy łącznie z miastami na prawach powiatu | dochody razem	[zł]	temat=P2913
+199167	poziom=6	gminy bez miast na prawach powiatu | dochody razem	[zł]	temat=P2913
+199168	poziom=6	miasta na prawach powiatu | dochody razem	[zł]	temat=P2913
+202141	poziom=6	gminy łącznie z miastami na prawach powiatu | Dział 756 - Dochody od osób prawnych, od osób fizycznych i od innych jednostek nieposiadających osobowości prawnej oraz wydatki związane z ich poborem	[zł]	temat=P2919
+202139	poziom=6	gminy bez miast na prawach powiatu | Dział 756 - Dochody od osób prawnych, od osób fizycznych i od innych jednostek nieposiadających osobowości prawnej oraz wydatki związane z ich poborem	[zł]	temat=P2919
+202140	poziom=6	miasta na prawach powiatu | Dział 756 - Dochody od osób prawnych, od osób fizycznych i od innych jednostek nieposiadających osobowości prawnej oraz wydatki związane z ich poborem	[zł]	temat=P2919
+202268	poziom=6	gminy łącznie z miastami na prawach powiatu | Dział 756 - Dochody od osób prawnych, od osób fizycznych i od innych jednostek nieposiadających osobowości prawnej oraz wydatki związane z ich poborem	[zł]	temat=P2920
+202270	poziom=6	gminy bez miast na prawach powiatu | Dział 756 - Dochody od osób prawnych, od osób fizycznych i od innych jednostek nieposiadających osobowości prawnej oraz wydatki związane z ich poborem	[zł]	temat=P2920
+202269	poziom=6	miasta na prawach powiatu | Dział 756 - Dochody od osób prawnych, od osób fizycznych i od innych jednostek nieposiadających osobowości prawnej oraz wydatki związane z ich poborem	[zł]	temat=P2920
+202421	poziom=5	Dział 756 - Dochody od osób prawnych, od osób fizycznych i od innych jednostek nieposiadających osobowości prawnej oraz wydatki związane z ich poborem | 	[zł]	temat=P2921
+202455	poziom=5	Dział 756 - Dochody od osób prawnych, od osób fizycznych i od innych jednostek nieposiadających osobowości prawnej oraz wydatki związane z ich poborem | 	[zł]	temat=P2922
+202489	poziom=3	Dział 756 - Dochody od osób prawnych, od osób fizycznych i od innych jednostek nieposiadających osobowości prawnej oraz wydatki związane z ich poborem | 	[zł]	temat=P2923
+202523	poziom=3	Dział 756 - Dochody od osób prawnych, od osób fizycznych i od innych jednostek nieposiadających osobowości prawnej oraz wydatki związane z ich poborem | 	[zł]	temat=P2924
+217218	poziom=3	dochody pierwotne brutto ogółem | 	[mln zł]	temat=P2949
+217219	poziom=3	dochody pierwotne brutto na 1 mieszkańca | 	[zł]	temat=P2950
+217220	poziom=3	dochody pierwotne brutto na 1 mieszkańca, Polska = 100 | 	[%]	temat=P2950
+217221	poziom=3	dochody do dyspozycji brutto ogółem | 	[mln zł]	temat=P2951
+217222	poziom=3	dochody do dyspozycji brutto na 1 mieszkańca | 	[zł]	temat=P2952
+217223	poziom=3	dochody do dyspozycji brutto na 1 mieszkańca, Polska = 100 | 	[%]	temat=P2952
+399646	poziom=5	ogółem | praca na rachunek własny poza rolnictwem lub dochody z wynajmu	[osoba]	temat=P3357
+399647	poziom=5	mężczyźni | praca na rachunek własny poza rolnictwem lub dochody z wynajmu	[osoba]	temat=P3357
+399648	poziom=5	kobiety | praca na rachunek własny poza rolnictwem lub dochody z wynajmu	[osoba]	temat=P3357
+399709	poziom=5	ogółem | praca na rachunek własny poza rolnictwem lub dochody z wynajmu	[osoba]	temat=P3358
+399711	poziom=5	15-19 | praca na rachunek własny poza rolnictwem lub dochody z wynajmu	[osoba]	temat=P3358
+399712	poziom=5	20-29 | praca na rachunek własny poza rolnictwem lub dochody z wynajmu	[osoba]	temat=P3358
+399713	poziom=5	30-39 | praca na rachunek własny poza rolnictwem lub dochody z wynajmu	[osoba]	temat=P3358
+399714	poziom=5	40-49 | praca na rachunek własny poza rolnictwem lub dochody z wynajmu	[osoba]	temat=P3358
+399715	poziom=5	50-59 | praca na rachunek własny poza rolnictwem lub dochody z wynajmu	[osoba]	temat=P3358
+399716	poziom=5	60-64 | praca na rachunek własny poza rolnictwem lub dochody z wynajmu	[osoba]	temat=P3358
+399717	poziom=5	65 i więcej | praca na rachunek własny poza rolnictwem lub dochody z wynajmu	[osoba]	temat=P3358
+458413	poziom=3	dochody pierwotne brutto ogółem | 	[mln zł]	temat=P3521
+458414	poziom=3	dochody pierwotne brutto na 1 mieszkańca | 	[zł]	temat=P3522
+458415	poziom=3	dochody pierwotne brutto na 1 mieszkańca, Polska = 100 | 	[%]	temat=P3522
+458416	poziom=3	dochody do dyspozycji brutto ogółem | 	[mln zł]	temat=P3523
+458417	poziom=3	dochody do dyspozycji brutto na 1 mieszkańca | 	[zł]	temat=P3524
+458418	poziom=3	dochody do dyspozycji brutto na 1 mieszkańca, Polska = 100 | 	[%]	temat=P3524
+1748914	poziom=6	gminy łącznie z miastami na prawach powiatu | Wydatki w Dziale 756 - Dochody od osób prawnych, od osób fizycznych i od innych jednostek nieposiadających osobowości prawnej oraz wydatki związane z ich poborem - ogółem	[zł]	temat=P3568
+1748927	poziom=6	gminy bez miast na prawach powiatu | Wydatki w Dziale 756 - Dochody od osób prawnych, od osób fizycznych i od innych jednostek nieposiadających osobowości prawnej oraz wydatki związane z ich poborem - ogółem	[zł]	temat=P3568
+1748940	poziom=6	miasta na prawach powiatu | Wydatki w Dziale 756 - Dochody od osób prawnych, od osób fizycznych i od innych jednostek nieposiadających osobowości prawnej oraz wydatki związane z ich poborem - ogółem	[zł]	temat=P3568
+1613008	poziom=3	dochody własne JST na 1 mieszkańca | 	[zł]	temat=P3960
+1621732	poziom=3	dochody budżetów gmin (ogółem, gminy łącznie z miastami na prawach powiatu) w mln zł | 	[mln zł]	temat=P3960
+1644148	poziom=5	gospodarstwa domowe, w których ponad 50% dochodów ogółem stanowiły dochody z działalności rolniczej | 	[gosp.]	temat=P4240
+1644149	poziom=5	gospodarstwa domowe, w których ponad 50% dochodów ogółem stanowiły dochody z działalności pozarolniczej | 	[gosp.]	temat=P4240
+1644150	poziom=5	gospodarstwa domowe, w których ponad 50% dochodów ogółem stanowiły dochody z pracy najemnej | 	[gosp.]	temat=P4240
+1644151	poziom=5	gospodarstwa domowe, w których ponad 50% dochodów ogółem stanowiły dochody z emerytury i renty | 	[gosp.]	temat=P4240
+1644152	poziom=5	gospodarstwa domowe, w których ponad 50% dochodów ogółem stanowiły dochody z niezarobkowych źródeł utrzymania poza emeryturą i rentą | 	[gosp.]	temat=P4240
+1644153	poziom=6	gospodarstwa domowe, w których ponad 50% dochodów ogółem stanowiły dochody z działalności rolniczej | 	[gosp.]	temat=P4241
+1644154	poziom=6	gospodarstwa domowe, w których ponad 50% dochodów ogółem stanowiły dochody z działalności pozarolniczej | 	[gosp.]	temat=P4241
+1644155	poziom=6	gospodarstwa domowe, w których ponad 50% dochodów ogółem stanowiły dochody z pracy najemnej | 	[gosp.]	temat=P4241
+1644156	poziom=6	gospodarstwa domowe, w których ponad 50% dochodów ogółem stanowiły dochody z emerytury i renty | 	[gosp.]	temat=P4241
+1644157	poziom=6	gospodarstwa domowe, w których ponad 50% dochodów ogółem stanowiły dochody z niezarobkowych źródeł utrzymania poza emeryturą i rentą | 	[gosp.]	temat=P4241
+1722878	poziom=5	ogółem | emerytura/renta/dochody kapitałowe (akcje, obligacje lub z własności)	[osoba]	temat=P4364
+1722885	poziom=5	mężczyźni | emerytura/renta/dochody kapitałowe (akcje, obligacje lub z własności)	[osoba]	temat=P4364
+1722892	poziom=5	kobiety | emerytura/renta/dochody kapitałowe (akcje, obligacje lub z własności)	[osoba]	temat=P4364
+1722899	poziom=5	ogółem | emerytura/renta/dochody kapitałowe (akcje, obligacje lub z własności)	[osoba]	temat=P4365
+1722906	poziom=5	w miastach | emerytura/renta/dochody kapitałowe (akcje, obligacje lub z własności)	[osoba]	temat=P4365
+1722913	poziom=5	na wsi | emerytura/renta/dochody kapitałowe (akcje, obligacje lub z własności)	[osoba]	temat=P4365
+1722920	poziom=5	ogółem | emerytura/renta/dochody kapitałowe (akcje, obligacje lub z własności)	[osoba]	temat=P4366
+1722927	poziom=5	mężczyźni | emerytura/renta/dochody kapitałowe (akcje, obligacje lub z własności)	[osoba]	temat=P4366
+1722934	poziom=5	kobiety | emerytura/renta/dochody kapitałowe (akcje, obligacje lub z własności)	[osoba]	temat=P4366
+1722941	poziom=5	ogółem | emerytura/renta/dochody kapitałowe (akcje, obligacje lub z własności)	[osoba]	temat=P4367
+1722948	poziom=5	w miastach | emerytura/renta/dochody kapitałowe (akcje, obligacje lub z własności)	[osoba]	temat=P4367
+1722955	poziom=5	na wsi | emerytura/renta/dochody kapitałowe (akcje, obligacje lub z własności)	[osoba]	temat=P4367
+1728448	poziom=4	ogółem | ogółem	[osoba]	temat=P4452
+1728455	poziom=4	ogółem | mężczyźni	[osoba]	temat=P4452
+1728462	poziom=4	ogółem | kobiety	[osoba]	temat=P4452
+1728469	poziom=4	w miastach | ogółem	[osoba]	temat=P4452
+1728476	poziom=4	w miastach | mężczyźni	[osoba]	temat=P4452
+1728483	poziom=4	w miastach | kobiety	[osoba]	temat=P4452
+1728490	poziom=4	na wsi | ogółem	[osoba]	temat=P4452
+1728497	poziom=4	na wsi | mężczyźni	[osoba]	temat=P4452
+1728504	poziom=4	na wsi | kobiety	[osoba]	temat=P4452
+1728511	poziom=4	ogółem | ogółem	[osoba]	temat=P4453
+1728518	poziom=4	ogółem | mężczyźni	[osoba]	temat=P4453
+1728525	poziom=4	ogółem | kobiety	[osoba]	temat=P4453
+1728532	poziom=4	w miastach | ogółem	[osoba]	temat=P4453
+1728539	poziom=4	w miastach | mężczyźni	[osoba]	temat=P4453
+1728546	poziom=4	w miastach | kobiety	[osoba]	temat=P4453
+1728553	poziom=4	na wsi | ogółem	[osoba]	temat=P4453
+1728560	poziom=4	na wsi | mężczyźni	[osoba]	temat=P4453
+1728567	poziom=4	na wsi | kobiety	[osoba]	temat=P4453

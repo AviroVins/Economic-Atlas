@@ -1,0 +1,93 @@
+1365234	poziom=6	saldo migracji ogółem | ogółem	[osoba]	temat=P1350
+1365235	poziom=6	saldo migracji ogółem | mężczyźni	[osoba]	temat=P1350
+1365236	poziom=6	saldo migracji ogółem | kobiety	[osoba]	temat=P1350
+80125	poziom=6	saldo migracji wewnętrznych | ogółem	[osoba]	temat=P1350
+80119	poziom=6	saldo migracji wewnętrznych | mężczyźni	[osoba]	temat=P1350
+80113	poziom=6	saldo migracji wewnętrznych | kobiety	[osoba]	temat=P1350
+80108	poziom=6	saldo migracji zagranicznych | ogółem	[osoba]	temat=P1350
+80120	poziom=6	saldo migracji zagranicznych | mężczyźni	[osoba]	temat=P1350
+80114	poziom=6	saldo migracji zagranicznych | kobiety	[osoba]	temat=P1350
+1365239	poziom=6	saldo migracji ogółem na 1000 ludności | ogółem	[osoba]	temat=P1350
+498816	poziom=6	saldo migracji wewnętrznych na 1000 ludności | ogółem	[osoba]	temat=P1350
+745534	poziom=6	saldo migracji zagranicznych na 1000 ludności | ogółem	[osoba]	temat=P1350
+72195	poziom=3	saldo migracji | ogółem	[osoba]	temat=P1351
+72194	poziom=3	saldo migracji | poniżej 20	[osoba]	temat=P1351
+72193	poziom=3	saldo migracji | 20-29	[osoba]	temat=P1351
+72192	poziom=3	saldo migracji | 30-44	[osoba]	temat=P1351
+72191	poziom=3	saldo migracji | 45-59	[osoba]	temat=P1351
+72190	poziom=3	saldo migracji | 60 lat i więcej	[osoba]	temat=P1351
+72274	poziom=3	saldo migracji | ogółem	[osoba]	temat=P1352
+72282	poziom=3	saldo migracji | wyższe	[osoba]	temat=P1352
+72281	poziom=3	saldo migracji | policealne	[osoba]	temat=P1352
+72280	poziom=3	saldo migracji | średnie	[osoba]	temat=P1352
+72279	poziom=3	saldo migracji | zasadnicze zawodowe	[osoba]	temat=P1352
+72273	poziom=3	saldo migracji | gimnazjalne	[osoba]	temat=P1352
+72278	poziom=3	saldo migracji | podstawowe	[osoba]	temat=P1352
+72276	poziom=3	saldo migracji | niepełne podstawowe i bez wykształcenia szkolnego	[osoba]	temat=P1352
+72275	poziom=3	saldo migracji | nieustalone	[osoba]	temat=P1352
+72277	poziom=3	saldo migracji | nieustalone (w tym niepełne podstawowe)	[osoba]	temat=P1352
+149164	poziom=6	saldo migracji | ogółem	[osoba]	temat=P1355
+453193	poziom=6	saldo migracji na 1000 ludności | ogółem	[osoba]	temat=P1355
+202545	poziom=5	saldo migracji | ogółem	[osoba]	temat=P1356
+202548	poziom=5	saldo migracji | mężczyźni	[osoba]	temat=P1356
+202551	poziom=5	saldo migracji | kobiety	[osoba]	temat=P1356
+3879	poziom=3	saldo migracji | ogółem	[osoba]	temat=P1362
+32411	poziom=3	saldo migracji | ogółem	[osoba]	temat=P1362
+32412	poziom=3	saldo migracji | ogółem	[osoba]	temat=P1362
+3880	poziom=3	saldo migracji | miasta	[osoba]	temat=P1362
+3882	poziom=3	saldo migracji | miasta	[osoba]	temat=P1362
+3881	poziom=3	saldo migracji | miasta	[osoba]	temat=P1362
+3883	poziom=3	saldo migracji | wieś	[osoba]	temat=P1362
+3885	poziom=3	saldo migracji | wieś	[osoba]	temat=P1362
+3884	poziom=3	saldo migracji | wieś	[osoba]	temat=P1362
+73776	poziom=3	saldo migracji | ogółem	[osoba]	temat=P1882
+73757	poziom=3	saldo migracji | ogółem	[osoba]	temat=P1882
+73758	poziom=3	saldo migracji | ogółem	[osoba]	temat=P1882
+73780	poziom=3	saldo migracji | Europa	[osoba]	temat=P1882
+73761	poziom=3	saldo migracji | Europa	[osoba]	temat=P1882
+73760	poziom=3	saldo migracji | Europa	[osoba]	temat=P1882
+73766	poziom=3	saldo migracji | Azja	[osoba]	temat=P1882
+73773	poziom=3	saldo migracji | Azja	[osoba]	temat=P1882
+73777	poziom=3	saldo migracji | Azja	[osoba]	temat=P1882
+73782	poziom=3	saldo migracji | Afryka	[osoba]	temat=P1882
+73765	poziom=3	saldo migracji | Afryka	[osoba]	temat=P1882
+73772	poziom=3	saldo migracji | Afryka	[osoba]	temat=P1882
+73781	poziom=3	saldo migracji | Ameryka Pn. i Śr.	[osoba]	temat=P1882
+73784	poziom=3	saldo migracji | Ameryka Pn. i Śr.	[osoba]	temat=P1882
+73762	poziom=3	saldo migracji | Ameryka Pn. i Śr.	[osoba]	temat=P1882
+73783	poziom=3	saldo migracji | Ameryka Południowa	[osoba]	temat=P1882
+73779	poziom=3	saldo migracji | Ameryka Południowa	[osoba]	temat=P1882
+73768	poziom=3	saldo migracji | Ameryka Południowa	[osoba]	temat=P1882
+73769	poziom=3	saldo migracji | Oceania	[osoba]	temat=P1882
+73763	poziom=3	saldo migracji | Oceania	[osoba]	temat=P1882
+73767	poziom=3	saldo migracji | Oceania	[osoba]	temat=P1882
+73771	poziom=3	saldo migracji | nieustalony	[osoba]	temat=P1882
+73764	poziom=3	saldo migracji | nieustalony	[osoba]	temat=P1882
+73775	poziom=3	saldo migracji | nieustalony	[osoba]	temat=P1882
+72198	poziom=3	saldo migracji | ogółem	[osoba]	temat=P1956
+72197	poziom=3	saldo migracji | mężczyźni	[osoba]	temat=P1956
+72196	poziom=3	saldo migracji | kobiety	[osoba]	temat=P1956
+269574	poziom=5	1 kwartał | saldo migracji wewnętrznych	[osoba]	temat=P3000
+269567	poziom=5	1 kwartał | saldo migracji zagranicznych	[osoba]	temat=P3000
+269575	poziom=5	2 kwartał | saldo migracji wewnętrznych	[osoba]	temat=P3000
+269568	poziom=5	2 kwartał | saldo migracji zagranicznych	[osoba]	temat=P3000
+269578	poziom=6	pierwsze półrocze | saldo migracji wewnętrznych	[osoba]	temat=P3000
+269571	poziom=6	pierwsze półrocze | saldo migracji zagranicznych	[osoba]	temat=P3000
+269576	poziom=5	3 kwartał | saldo migracji wewnętrznych	[osoba]	temat=P3000
+269569	poziom=5	3 kwartał | saldo migracji zagranicznych	[osoba]	temat=P3000
+269580	poziom=5	1-3 kwartały | saldo migracji wewnętrznych	[osoba]	temat=P3000
+269573	poziom=5	1-3 kwartały | saldo migracji zagranicznych	[osoba]	temat=P3000
+269577	poziom=5	4 kwartał | saldo migracji wewnętrznych	[osoba]	temat=P3000
+269570	poziom=5	4 kwartał | saldo migracji zagranicznych	[osoba]	temat=P3000
+269579	poziom=6	rok | saldo migracji wewnętrznych	[osoba]	temat=P3000
+269572	poziom=6	rok | saldo migracji zagranicznych	[osoba]	temat=P3000
+289431	poziom=3	saldo migracji | w wieku przedprodukcyjnym	[osoba]	temat=P3184
+289428	poziom=3	saldo migracji | w wieku produkcyjnym	[osoba]	temat=P3184
+289425	poziom=3	saldo migracji | w wieku poprodukcyjnym	[osoba]	temat=P3184
+289442	poziom=3	saldo migracji | w wieku przedprodukcyjnym	[osoba]	temat=P3185
+289439	poziom=3	saldo migracji | w wieku produkcyjnym	[osoba]	temat=P3185
+289436	poziom=3	saldo migracji | w wieku poprodukcyjnym	[osoba]	temat=P3185
+396244	poziom=5	saldo migracji | w wieku przedprodukcyjnym	[osoba]	temat=P3313
+396239	poziom=5	saldo migracji | w wieku produkcyjnym	[osoba]	temat=P3313
+396234	poziom=5	saldo migracji | w wieku poprodukcyjnym	[osoba]	temat=P3313
+1727981	poziom=3	saldo migracji międzywojewódzkich na pobyt stały ludności w wieku 25–34 lat | 	[osoba]	temat=P4382

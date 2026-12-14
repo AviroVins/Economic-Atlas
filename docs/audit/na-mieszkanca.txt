@@ -1,0 +1,1000 @@
+1646066	poziom=6	powierzchnia lasów na 1 mieszkańca | 	[ar]	temat=P1408
+1646059	poziom=6	powierzchnia gminnych gruntów leśnych na 1 mieszkańca | 	[m2]	temat=P1487
+396249	poziom=6	zużycie wody w gospodarstwach domowych ogółem na 1 mieszkańca | 	[m3]	temat=P1600
+396248	poziom=6	zużycie wody w gospodarstwach domowych w miastach na 1 mieszkańca | 	[m3]	temat=P1600
+396250	poziom=6	zużycie wody w gospodarstwach domowych na wsi na 1 mieszkańca | 	[m3]	temat=P1600
+634118	poziom=6	zużycie energii elektrycznej na 1 mieszkańca | 	[kWh]	temat=P1604
+1644141	poziom=6	dwutlenek siarki na 1 mieszkańca | 	[kg]	temat=P1651
+1644142	poziom=6	tlenki azotu na 1 mieszkańca | 	[kg]	temat=P1651
+455420	poziom=6	zużycie wody na 1 mieszkańca | 	[m3]	temat=P1669
+474248	poziom=3	zużycie ogółem na 1 mieszkańca | 	[kWh]	temat=P1675
+455426	poziom=6	z podwyższonym usuwaniem biogenów na 1 mieszkańca | 	[m3/dobę]	temat=P1694
+634120	poziom=6	odprowadzone na 1 mieszkańca | 	[-]	temat=P1700
+1725254	poziom=6	ilość ścieków komunalnych odprowadzanych do zarejestrowanych instalacji na 1 mieszkańca | 	[m3]	temat=P1700
+1725255	poziom=6	ilość oczyszczanych ścieków komunalnych na 1 mieszkańca | 	[m3]	temat=P1700
+288644	poziom=6	oszczędzanie energii na 1 mieszkańca | 	[zł]	temat=P1854
+288063	poziom=5	zużycie energii elektrycznej na 1 mieszkańca | ogółem	[kWh]	temat=P1880
+288062	poziom=5	zużycie energii elektrycznej na 1 mieszkańca | na wsi	[kWh]	temat=P1880
+455421	poziom=6	ogółem na 1 mieszkańca | 	[m3]	temat=P1984
+288096	poziom=3	wpływy ogółem na 1 mieszkańca | 	[zł]	temat=P1993
+148607	poziom=5	wg PKD 2004 | na 1 mieszkańca	[zł]	temat=P2321
+148608	poziom=5	wg PKD 2007 | na 1 mieszkańca	[zł]	temat=P2321
+454140	poziom=3	na 1 mieszkańca | 	[zł]	temat=P2329
+60320	poziom=3	na 1 mieszkańca | 	[zł]	temat=P2401
+60550	poziom=3	sprzedaż na 1 mieszkańca (PKD2004) | 	[zł]	temat=P2422
+152349	poziom=3	sprzedaż na 1 mieszkańca (PKD2007) | 	[zł]	temat=P2422
+1753226	poziom=3	sprzedaż na 1 mieszkańca (PKD2007) w tys.zł | 	[tys. zł]	temat=P2422
+455424	poziom=6	ogółem na 1 mieszkańca | 	[kg]	temat=P2438
+288061	poziom=6	odpady z gospodarstw domowych przypadające na 1 mieszkańca | 	[kg]	temat=P2438
+79175	poziom=6	ogółem | woda z wodociągów	[m3]	temat=P2442
+79169	poziom=6	ogółem | gaz z sieci w m3	[m3]	temat=P2442
+633080	poziom=6	ogółem | gaz z sieci w kWh	[kWh]	temat=P2442
+79176	poziom=6	w miastach | woda z wodociągów	[m3]	temat=P2442
+79173	poziom=6	w miastach | energia elektryczna w miastach	[kWh]	temat=P2442
+79170	poziom=6	w miastach | gaz z sieci w m3	[m3]	temat=P2442
+633086	poziom=6	w miastach | gaz z sieci w kWh	[kWh]	temat=P2442
+79177	poziom=6	na wsi | woda z wodociągów	[m3]	temat=P2442
+79171	poziom=6	na wsi | gaz z sieci w m3	[m3]	temat=P2442
+633094	poziom=6	na wsi | gaz z sieci w kWh	[kWh]	temat=P2442
+65717	poziom=3	produkt krajowy brutto na 1 mieszkańca | 	[zł]	temat=P2536
+65718	poziom=3	produkt krajowy brutto na 1 mieszkańca, Polska = 100 | 	[%]	temat=P2536
+65780	poziom=3	dochody pierwotne brutto na 1 mieszkańca | 	[zł]	temat=P2548
+65781	poziom=3	dochody pierwotne brutto na 1 mieszkańca, Polska = 100 | 	[%]	temat=P2548
+65783	poziom=3	dochody do dyspozycji brutto na 1 mieszkańca | 	[zł]	temat=P2550
+65784	poziom=3	dochody do dyspozycji brutto na 1 mieszkańca, Polska = 100 | 	[%]	temat=P2550
+65753	poziom=4	produkt krajowy brutto na 1 mieszkańca | 	[zł]	temat=P2552
+65754	poziom=4	produkt krajowy brutto na 1 mieszkańca, Polska = 100 | 	[%]	temat=P2552
+65752	poziom=4	produkt krajowy brutto na 1 mieszkańca, region=100 | 	[%]	temat=P2552
+76033	poziom=3	wartość dodana brutto na 1 mieszkańca | 	[zł]	temat=P2620
+105809	poziom=3	dynamika produktu krajowego brutto na 1 mieszkańca, rok poprzedni=100 | 	[-]	temat=P2740
+105811	poziom=3	dynamika dochodów do dyspozycji brutto na 1 mieszkańca, rok poprzedni=100 | 	[-]	temat=P2742
+288092	poziom=3	ochrona różnorodności biologicznej i krajobrazu na 1 mieszkańca | 	[zł]	temat=P2746
+397832	poziom=5	nakłady inwestycyjne w przedsiębiorstwach na 1 mieszkańca | 	[zł]	temat=P2755
+397831	poziom=5	wartość brutto środków trwałych w przedsiębiorstwach na 1 mieszkańca | 	[zł]	temat=P2755
+397830	poziom=5	nakłady inwestycyjne w przedsiębiorstwach na 1 mieszkańca w wieku produkcyjnym | 	[zł]	temat=P2755
+471846	poziom=5	wartość brutto środków trwałych w przedsiębiorstwach na 1 mieszkańca, Polska = 100 | 	[%]	temat=P2755
+148611	poziom=3	wg PKD 2004 | na 1 mieszkańca	[zł]	temat=P2781
+148612	poziom=3	wg PKD 2007 | na 1 mieszkańca	[zł]	temat=P2781
+458172	poziom=3	wg PKD 2007 | na 1 mieszkańca, Polska = 100	[%]	temat=P2781
+1644088	poziom=3	wg PKD 2007 | w sektorze MŚP na 1 mieszkańca	[zł]	temat=P2781
+288099	poziom=6	gminy łącznie z miastami na prawach powiatu | wpływy z opłaty eksploatacyjnej w dziale 756 na 1 mieszkańca	[zł]	temat=P2915
+217126	poziom=4	produkt krajowy brutto na 1 mieszkańca | 	[zł]	temat=P2928
+217127	poziom=4	produkt krajowy brutto na 1 mieszkańca, Polska = 100 | 	[%]	temat=P2928
+217125	poziom=4	produkt krajowy brutto na 1 mieszkańca, region=100 | 	[%]	temat=P2928
+217141	poziom=3	produkt krajowy brutto na 1 mieszkańca | 	[zł]	temat=P2933
+217142	poziom=3	produkt krajowy brutto na 1 mieszkańca, Polska = 100 | 	[%]	temat=P2933
+217144	poziom=3	dynamika produktu krajowego brutto na 1 mieszkańca, rok poprzedni=100 | 	[-]	temat=P2935
+217176	poziom=3	wartość dodana brutto na 1 mieszkańca | 	[zł]	temat=P2940
+217219	poziom=3	dochody pierwotne brutto na 1 mieszkańca | 	[zł]	temat=P2950
+217220	poziom=3	dochody pierwotne brutto na 1 mieszkańca, Polska = 100 | 	[%]	temat=P2950
+217222	poziom=3	dochody do dyspozycji brutto na 1 mieszkańca | 	[zł]	temat=P2952
+217223	poziom=3	dochody do dyspozycji brutto na 1 mieszkańca, Polska = 100 | 	[%]	temat=P2952
+217228	poziom=3	dynamika dochodów do dyspozycji brutto na 1 mieszkańca, rok poprzedni=100 | 	[-]	temat=P2954
+395390	poziom=5	kapitał zagraniczny na 1 mieszkańca w wieku produkcyjnym | 	[zł]	temat=P3296
+1724788	poziom=6	powierzchnia gminnych terenów zieleni na 1 mieszkańca | 	[m2]	temat=P3303
+1724789	poziom=6	powierzchnia terenów zieleni ogółem na 1 mieszkańca | 	[m2]	temat=P3303
+1724791	poziom=6	powierzchnia parków, zieleńców i terenów zieleni osiedlowej na 1 mieszkańca | 	[m2]	temat=P3303
+1646048	poziom=6	powierzchnia obszarów prawnie chronionych na 1 mieszkańca | 	[m2]	temat=P3312
+1646049	poziom=6	powierzchnia obszarów prawnie chronionych powołanych przez gminę na 1 mieszkańca | 	[m2]	temat=P3312
+1617496	poziom=3	wartość kapitału zagranicznego na 1 mieszkańca w wieku produkcyjnym (Polska=100) | 	[-]	temat=P3407
+454187	poziom=3	wartość brutto środków trwałych na 1 mieszkańca | 	[zł]	temat=P3471
+458421	poziom=3	produkt krajowy brutto na 1 mieszkańca | 	[zł]	temat=P3499
+458424	poziom=3	dynamika produktu krajowego brutto na 1 mieszkańca, rok poprzedni=100 | 	[-]	temat=P3499
+458422	poziom=3	produkt krajowy brutto na 1 mieszkańca, Polska = 100 | 	[%]	temat=P3499
+1496068	poziom=3	wskaźnik dyspersji PKB na 1 mieszkańca obliczony na poziomie regionów dla Polski | 	[%]	temat=P3499
+458426	poziom=4	produkt krajowy brutto na 1 mieszkańca | 	[zł]	temat=P3501
+458427	poziom=4	produkt krajowy brutto na 1 mieszkańca, Polska = 100 | 	[%]	temat=P3501
+458425	poziom=4	produkt krajowy brutto na 1 mieszkańca, region=100 | 	[%]	temat=P3501
+1609870	poziom=4	wskaźnik dyspersji PKB na 1 mieszkańca obliczony na poziomie podregionów dla Polski | 	[%]	temat=P3501
+1645352	poziom=4	wskaźnik dyspersji PKB na 1 mieszkańca obliczony na poziomie podregionów dla poszczególnych regionów | 	[%]	temat=P3501
+458430	poziom=3	dynamika produktu krajowego brutto na 1 mieszkańca, rok poprzedni=100 | 	[-]	temat=P3503
+458443	poziom=3	wartość dodana brutto na 1 mieszkańca | 	[zł]	temat=P3509
+458444	poziom=3	wartość dodana brutto na 1 mieszkańca, Polska=100 | 	[%]	temat=P3509
+458414	poziom=3	dochody pierwotne brutto na 1 mieszkańca | 	[zł]	temat=P3522
+458415	poziom=3	dochody pierwotne brutto na 1 mieszkańca, Polska = 100 | 	[%]	temat=P3522
+458417	poziom=3	dochody do dyspozycji brutto na 1 mieszkańca | 	[zł]	temat=P3524
+458418	poziom=3	dochody do dyspozycji brutto na 1 mieszkańca, Polska = 100 | 	[%]	temat=P3524
+458412	poziom=3	dynamika dochodów do dyspozycji brutto na 1 mieszkańca, rok poprzedni=100 | 	[-]	temat=P3526
+634994	poziom=3	przewozy pasażerskie na 1 mieszkańca | 	[-]	temat=P3603
+634993	poziom=4	nakłady na 1 mieszkańca | 	[zł]	temat=P3804
+1725019	poziom=6	powierzchnia użytkowa mieszkań oddanych do użytkowania na 1 mieszkańca | 	[m2]	temat=P3820
+1601779	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601781	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601783	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601785	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601787	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601789	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601791	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601793	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601795	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601797	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601799	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601801	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601803	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601805	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601807	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601809	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601811	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601813	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601815	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601817	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601819	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601821	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601823	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601825	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601827	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601829	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601831	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601833	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601835	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601837	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601839	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601841	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601843	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601845	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601847	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601849	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601851	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601853	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601855	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601857	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601859	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601861	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601863	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601865	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601867	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601869	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601871	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601873	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601875	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601877	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601879	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601881	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601883	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601885	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601887	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601889	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601891	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601893	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601895	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601897	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601899	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601901	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601903	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601905	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601907	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601909	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601911	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601913	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601915	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601917	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601919	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601921	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601923	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601925	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601927	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601929	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601931	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601933	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601935	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601937	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601939	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601941	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601943	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601945	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601947	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601949	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601951	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601953	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601955	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601957	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601959	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601961	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601963	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601965	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601967	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601969	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601971	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601973	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601975	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601977	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601979	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601981	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601983	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601985	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601987	poziom=3	ogółem (S.13) | ogółem	[zł]	temat=P3883
+1601989	poziom=3	ogółem (S.13) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1601991	poziom=3	ogółem (S.13) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1601993	poziom=3	ogółem (S.13) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1602019	poziom=3	ogółem (S.13) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1602021	poziom=3	ogółem (S.13) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1602023	poziom=3	ogółem (S.13) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1602049	poziom=3	ogółem (S.13) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1602051	poziom=3	ogółem (S.13) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1602053	poziom=3	ogółem (S.13) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1602079	poziom=3	ogółem (S.13) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1602081	poziom=3	ogółem (S.13) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1602083	poziom=3	ogółem (S.13) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1602109	poziom=3	ogółem (S.13) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1602111	poziom=3	ogółem (S.13) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1602113	poziom=3	ogółem (S.13) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1602139	poziom=3	ogółem (S.13) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1602141	poziom=3	ogółem (S.13) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1602143	poziom=3	ogółem (S.13) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1602169	poziom=3	ogółem (S.13) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1602171	poziom=3	ogółem (S.13) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1602173	poziom=3	ogółem (S.13) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1602199	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602205	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602207	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602209	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602211	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602213	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602215	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602229	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602235	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602237	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602239	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602241	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602243	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602245	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602259	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602265	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602267	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602269	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602271	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602273	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602275	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602289	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602295	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602297	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602299	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602301	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602303	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602305	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602319	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602325	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602327	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602329	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602331	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602333	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602335	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602349	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602355	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602357	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602359	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602361	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602363	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602365	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602379	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602385	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602387	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602389	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602391	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602393	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602395	poziom=3	ogółem (S.13) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1602409	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602427	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602429	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602431	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602433	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602439	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602457	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602459	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602461	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602463	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602469	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602487	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602489	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602491	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602493	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602499	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602517	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602519	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602521	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602523	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602529	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602547	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602549	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602551	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602553	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602559	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602577	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602579	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602581	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602583	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602589	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602607	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602609	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602611	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602613	poziom=3	ogółem (S.13) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1602619	poziom=3	ogółem (S.13) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1602645	poziom=3	ogółem (S.13) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1602647	poziom=3	ogółem (S.13) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1602649	poziom=3	ogółem (S.13) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1602675	poziom=3	ogółem (S.13) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1602677	poziom=3	ogółem (S.13) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1602679	poziom=3	ogółem (S.13) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1602705	poziom=3	ogółem (S.13) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1602707	poziom=3	ogółem (S.13) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1602709	poziom=3	ogółem (S.13) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1602735	poziom=3	ogółem (S.13) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1602737	poziom=3	ogółem (S.13) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1602739	poziom=3	ogółem (S.13) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1602765	poziom=3	ogółem (S.13) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1602767	poziom=3	ogółem (S.13) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1602769	poziom=3	ogółem (S.13) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1602795	poziom=3	ogółem (S.13) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1602797	poziom=3	ogółem (S.13) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1602799	poziom=3	ogółem (S.13) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1602825	poziom=3	ogółem (S.13) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1602827	poziom=3	ogółem (S.13) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1602829	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602831	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602833	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602835	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602837	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602839	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602841	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602843	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602845	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602847	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602849	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602851	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602853	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602855	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602857	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602859	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602861	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602863	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602865	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602867	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602869	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602871	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602873	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602875	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602877	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602879	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602881	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602883	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602885	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602887	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602889	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602891	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602893	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602895	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602897	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602899	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602901	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602903	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602905	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602907	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602909	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602911	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602913	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602915	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602917	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602919	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602921	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602923	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602925	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602927	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602929	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602931	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602933	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602935	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602937	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602939	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602941	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602943	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602945	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602947	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602949	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602951	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602953	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602955	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602957	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602959	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602961	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602963	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602965	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602967	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602969	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602971	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602973	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602975	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602977	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602979	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602981	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602983	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602985	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602987	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602989	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602991	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602993	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602995	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602997	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1602999	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1603001	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1603003	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1603005	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1603007	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1603009	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1603011	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1603013	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1603015	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1603017	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1603019	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1603021	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1603023	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1603025	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1603027	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1603029	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1603031	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1603033	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1603035	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1603037	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | ogółem	[zł]	temat=P3883
+1603039	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1603041	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1603043	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1603069	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1603071	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1603073	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1603099	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1603101	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1603103	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1606663	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1606665	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1606667	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1603159	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1603161	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1603163	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1603189	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1603191	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1603193	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1603219	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1603221	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1603223	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1603249	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603255	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603257	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603259	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603261	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603263	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603265	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603279	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603285	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603287	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603289	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603291	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603293	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603295	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603309	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603315	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603317	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603319	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603321	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603323	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603325	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603339	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603345	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603347	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603349	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603351	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603353	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603355	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603369	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603375	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603377	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603379	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603381	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603383	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603385	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603399	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603405	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603407	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603409	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603411	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603413	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603415	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603429	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603435	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603437	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603439	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603441	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603443	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603445	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1603459	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603477	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603479	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603481	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603483	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603489	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603507	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603509	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603511	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603513	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603519	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603537	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603539	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603541	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603543	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603549	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603567	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603569	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603571	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603573	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603579	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603597	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603599	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603601	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603603	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603609	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603627	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603629	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603631	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603633	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603639	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603657	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603659	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603661	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603663	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1603669	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1603695	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1603697	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1603699	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1603725	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1603727	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1603729	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1603755	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1603757	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1603759	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1603785	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1603787	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1603789	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1603815	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1603817	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1603819	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1603845	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1603847	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1603849	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1603875	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1603877	poziom=3	Podsektor instytucji rządowych na szczeblu centralnym (S.1311) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1603879	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603881	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603883	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603885	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603887	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603889	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603891	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603893	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603895	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603897	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603899	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603901	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603903	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603905	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603907	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603909	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603911	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603913	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603915	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603917	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603919	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603921	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603923	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603925	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603927	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603929	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603931	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603933	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603935	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603937	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603939	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603941	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603943	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603945	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603947	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603949	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603951	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603953	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603955	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603957	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603959	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603961	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603963	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603965	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603967	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603969	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603971	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603973	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603975	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603977	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603979	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603981	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603983	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603985	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603987	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603989	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603991	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603993	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603995	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603997	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1603999	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604001	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604003	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604005	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604007	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604009	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604011	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604013	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604015	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604017	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604019	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604021	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604023	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604025	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604027	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604029	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604031	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604033	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604035	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604037	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604039	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604041	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604043	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604045	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604047	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604049	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604051	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604053	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604055	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604057	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604059	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604061	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604063	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604065	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604067	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604069	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604071	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604073	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604075	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604077	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604079	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604081	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604083	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604085	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604087	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | ogółem	[zł]	temat=P3883
+1604089	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1604091	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1604093	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1604119	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1604121	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1604123	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1604149	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1604151	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1604153	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1604179	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1604181	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1604183	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1604209	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1604211	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1604213	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1604239	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1604241	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1604243	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1604269	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1604271	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1604273	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1604299	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604305	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604307	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604309	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604311	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604313	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604315	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604329	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604335	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604337	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604339	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604341	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604343	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604345	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604359	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604365	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604367	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604369	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604371	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604373	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604375	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604389	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604395	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604397	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604399	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604401	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604403	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604405	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604419	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604425	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604427	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604429	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604431	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604433	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604435	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604449	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604455	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604457	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604459	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604461	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604463	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604465	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604479	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604485	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604487	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604489	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604491	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604493	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604495	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1604509	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604527	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604529	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604531	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604533	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604539	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604557	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604559	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604561	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604563	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604569	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604587	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604589	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604591	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604593	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604599	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604617	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604619	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604621	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604623	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604629	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604647	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604649	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604651	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604653	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604659	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604677	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604679	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604681	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604683	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604689	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604707	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604709	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604711	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604713	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1604719	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1604745	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1604747	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1604749	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1604775	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1604777	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1604779	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1604805	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1604807	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1604809	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1604835	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1604837	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1604839	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1604865	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1604867	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1604869	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1604895	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1604897	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1604899	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1604925	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1604927	poziom=3	Podsektor instytucji samorządowych na szczeblu lokalnym (S.1313) | Wydatki w sferze otoczenia polityki rozwoju (IV)	[zł]	temat=P3883
+1604929	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604931	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604933	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604935	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604937	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604939	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604941	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604943	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604945	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604947	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604949	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604951	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604953	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604955	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604957	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604959	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604961	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604963	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604965	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604967	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604969	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604971	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604973	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604975	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604977	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604979	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604981	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604983	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604985	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604987	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604989	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604991	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604993	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604995	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604997	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1604999	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605001	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605003	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605005	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605007	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605009	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605011	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605013	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605015	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605017	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605019	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605021	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605023	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605025	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605027	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605029	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605031	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605033	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605035	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605037	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605039	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605041	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605043	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605045	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605047	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605049	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605051	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605053	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605055	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605057	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605059	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605061	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605063	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605065	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605067	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605069	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605071	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605073	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605075	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605077	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605079	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605081	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605083	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605085	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605087	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605089	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605091	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605093	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605095	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605097	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605099	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605101	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605103	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605105	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605107	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605109	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605111	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605113	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605115	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605117	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605119	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605121	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605123	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605125	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605127	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605129	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605131	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605133	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605135	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605137	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | ogółem	[zł]	temat=P3883
+1605139	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1605141	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1605143	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1605169	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1605171	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1605173	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1605199	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1605201	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1605203	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1605229	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1605231	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1605233	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1605259	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1605261	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1605263	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1605289	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1605291	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1605293	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1605319	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1605321	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1605323	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Generująca wysoką wartość dodaną gospodarka oparta na wiedzy (I)	[zł]	temat=P3883
+1605349	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605355	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605357	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605359	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605361	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605363	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605365	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605379	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605385	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605387	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605389	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605391	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605393	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605395	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605409	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605415	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605417	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605419	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605421	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605423	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605425	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605439	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605445	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605447	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605449	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605451	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605453	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605455	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605469	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605475	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605477	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605479	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605481	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605483	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605485	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605499	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605505	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605507	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605509	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605511	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605513	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605515	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605529	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605535	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605537	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605539	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605541	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605543	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605545	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Kapitał rzeczowy, ludzki i społeczny kluczowy dla procesów rozwoju (II)	[zł]	temat=P3883
+1605559	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1605577	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1605579	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1605581	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1605583	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1605589	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1605607	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1605609	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1605611	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1605613	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1605619	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1605637	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1605639	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1605641	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1605643	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1605649	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1605667	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1605669	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1605671	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1605673	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1605679	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1605697	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1605699	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1605701	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1605703	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1605709	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1605727	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1605729	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1605731	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1605733	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1605739	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
+1605757	poziom=3	Podsektor funduszy zabezpieczenia społecznego (S.1314) | Baza gospodarczo-społeczna warunkująca realizację polityki rozwoju (III)	[zł]	temat=P3883
